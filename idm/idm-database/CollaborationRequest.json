@@ -1,0 +1,544 @@
+[{
+  "_id": {
+    "$oid": "6852e3cebe67ff1130ad0f35"
+  },
+  "status": "APPROVED",
+  "resolvedAt": {
+    "$date": "2025-06-18T16:05:52.551Z"
+  },
+  "request": {
+    "dataspaceId": {
+      "$oid": "682cb65ffa344d72f3989578"
+    },
+    "username": "crownest",
+    "requestDate": {
+      "$date": "2025-06-18T16:05:34.328Z"
+    }
+  },
+  "approve": {
+    "dataspaceId": {
+      "$oid": "682cae99fa344d72f398956d"
+    },
+    "username": "thesaly",
+    "decisionDate": {
+      "$date": "2025-06-18T16:05:52.551Z"
+    }
+  },
+  "createdAt": {
+    "$date": "2025-06-18T16:05:34.328Z"
+  },
+  "createdBy": "crownest",
+  "updatedAt": {
+    "$date": "2025-06-18T16:05:52.551Z"
+  },
+  "updatedBy": "thesaly"
+},
+{
+  "_id": {
+    "$oid": "68540b0015344052013084c0"
+  },
+  "status": "APPROVED",
+  "resolvedAt": {
+    "$date": "2025-06-19T13:06:32.354Z"
+  },
+  "request": {
+    "dataspaceId": {
+      "$oid": "682cb65ffa344d72f3989578"
+    },
+    "username": "crownest",
+    "requestDate": {
+      "$date": "2025-06-19T13:05:04.013Z"
+    }
+  },
+  "approve": {
+    "dataspaceId": {
+      "$oid": "682cae99fa344d72f398956d"
+    },
+    "username": "thesaly",
+    "decisionDate": {
+      "$date": "2025-06-19T13:06:32.354Z"
+    }
+  },
+  "createdAt": {
+    "$date": "2025-06-19T13:05:04.013Z"
+  },
+  "createdBy": "crownest",
+  "updatedAt": {
+    "$date": "2025-06-19T13:06:32.354Z"
+  },
+  "updatedBy": "thesaly"
+},
+{
+  "_id": {
+    "$oid": "685bf48d1534405201308550"
+  },
+  "status": "APPROVED",
+  "resolvedAt": {
+    "$date": "2025-07-09T18:40:33.821Z"
+  },
+  "request": {
+    "dataspaceId": {
+      "$oid": "685bf3cb1534405201308538"
+    },
+    "username": "alan",
+    "requestDate": {
+      "$date": "2025-06-25T13:07:25.707Z"
+    }
+  },
+  "approve": {
+    "dataspaceId": {
+      "$oid": "682cb65ffa344d72f3989578"
+    },
+    "username": "crownest",
+    "decisionDate": {
+      "$date": "2025-07-09T18:40:33.821Z"
+    }
+  },
+  "createdAt": {
+    "$date": "2025-06-25T13:07:25.707Z"
+  },
+  "createdBy": "alan",
+  "updatedAt": {
+    "$date": "2025-07-09T18:40:33.821Z"
+  },
+  "updatedBy": "crownest"
+},
+{
+  "_id": {
+    "$oid": "685bf8ba15344052013085a0"
+  },
+  "status": "APPROVED",
+  "resolvedAt": {
+    "$date": "2025-06-25T13:27:08.077Z"
+  },
+  "request": {
+    "dataspaceId": {
+      "$oid": "685bf87a1534405201308594"
+    },
+    "username": "brian1",
+    "requestDate": {
+      "$date": "2025-06-25T13:25:14.243Z"
+    }
+  },
+  "approve": {
+    "dataspaceId": {
+      "$oid": "685bf3cb1534405201308538"
+    },
+    "username": "alan",
+    "decisionDate": {
+      "$date": "2025-06-25T13:27:08.077Z"
+    }
+  },
+  "createdAt": {
+    "$date": "2025-06-25T13:25:14.243Z"
+  },
+  "createdBy": "brian1",
+  "updatedAt": {
+    "$date": "2025-06-25T13:27:08.077Z"
+  },
+  "updatedBy": "alan"
+},
+{
+  "_id": {
+    "$oid": "685d17ec5cd2dc6eeac5fbb8"
+  },
+  "status": "APPROVED",
+  "resolvedAt": {
+    "$date": "2025-06-26T09:51:14.011Z"
+  },
+  "request": {
+    "dataspaceId": {
+      "$oid": "685bf3cb1534405201308538"
+    },
+    "username": "alan",
+    "requestDate": {
+      "$date": "2025-06-26T09:50:36.847Z"
+    }
+  },
+  "approve": {
+    "dataspaceId": {
+      "$oid": "685bf87a1534405201308594"
+    },
+    "username": "brian1",
+    "decisionDate": {
+      "$date": "2025-06-26T09:51:14.011Z"
+    }
+  },
+  "createdAt": {
+    "$date": "2025-06-26T09:50:36.847Z"
+  },
+  "createdBy": "alan",
+  "updatedAt": {
+    "$date": "2025-06-26T09:51:14.011Z"
+  },
+  "updatedBy": "brian1"
+},
+{
+  "_id": {
+    "$oid": "685d30745cd2dc6eeac5fc18"
+  },
+  "status": "APPROVED",
+  "resolvedAt": {
+    "$date": "2025-06-26T11:37:58.936Z"
+  },
+  "request": {
+    "dataspaceId": {
+      "$oid": "685d303c5cd2dc6eeac5fc0c"
+    },
+    "username": "brian2",
+    "requestDate": {
+      "$date": "2025-06-26T11:35:16.726Z"
+    }
+  },
+  "approve": {
+    "dataspaceId": {
+      "$oid": "685bf3cb1534405201308538"
+    },
+    "username": "alan",
+    "decisionDate": {
+      "$date": "2025-06-26T11:37:58.936Z"
+    }
+  },
+  "createdAt": {
+    "$date": "2025-06-26T11:35:16.726Z"
+  },
+  "createdBy": "brian2",
+  "updatedAt": {
+    "$date": "2025-06-26T11:37:58.936Z"
+  },
+  "updatedBy": "alan"
+},
+{
+  "_id": {
+    "$oid": "6863c51842f1731caa0d7bc5"
+  },
+  "status": "APPROVED",
+  "resolvedAt": {
+    "$date": "2025-07-01T11:25:54.175Z"
+  },
+  "request": {
+    "dataspaceId": {
+      "$oid": "6863c4f542f1731caa0d7bad"
+    },
+    "username": "brian5",
+    "requestDate": {
+      "$date": "2025-07-01T11:23:04.299Z"
+    }
+  },
+  "approve": {
+    "dataspaceId": {
+      "$oid": "685bf3cb1534405201308538"
+    },
+    "username": "alan",
+    "decisionDate": {
+      "$date": "2025-07-01T11:25:54.175Z"
+    }
+  },
+  "createdAt": {
+    "$date": "2025-07-01T11:23:04.299Z"
+  },
+  "createdBy": "brian5",
+  "updatedAt": {
+    "$date": "2025-07-01T11:25:54.175Z"
+  },
+  "updatedBy": "alan"
+},
+{
+  "_id": {
+    "$oid": "686ba22e42f1731caa0d7d8f"
+  },
+  "status": "APPROVED",
+  "resolvedAt": {
+    "$date": "2025-07-07T10:34:39.495Z"
+  },
+  "request": {
+    "dataspaceId": {
+      "$oid": "686ba1fd42f1731caa0d7d77"
+    },
+    "username": "brian6",
+    "requestDate": {
+      "$date": "2025-07-07T10:32:14.664Z"
+    }
+  },
+  "approve": {
+    "dataspaceId": {
+      "$oid": "685bf3cb1534405201308538"
+    },
+    "username": "alan",
+    "decisionDate": {
+      "$date": "2025-07-07T10:34:39.495Z"
+    }
+  },
+  "createdAt": {
+    "$date": "2025-07-07T10:32:14.664Z"
+  },
+  "createdBy": "brian6",
+  "updatedAt": {
+    "$date": "2025-07-07T10:34:39.495Z"
+  },
+  "updatedBy": "alan"
+},
+{
+  "_id": {
+    "$oid": "686eb79393fbe5388cb95aae"
+  },
+  "status": "APPROVED",
+  "resolvedAt": {
+    "$date": "2025-07-09T18:45:41.624Z"
+  },
+  "request": {
+    "dataspaceId": {
+      "$oid": "682cb65ffa344d72f3989578"
+    },
+    "username": "crownest",
+    "requestDate": {
+      "$date": "2025-07-09T18:40:19.922Z"
+    }
+  },
+  "approve": {
+    "dataspaceId": {
+      "$oid": "682cbfe3fa344d72f3989594"
+    },
+    "username": "itc_cluster",
+    "decisionDate": {
+      "$date": "2025-07-09T18:45:41.624Z"
+    }
+  },
+  "createdAt": {
+    "$date": "2025-07-09T18:40:19.922Z"
+  },
+  "createdBy": "crownest",
+  "updatedAt": {
+    "$date": "2025-07-09T18:45:41.624Z"
+  },
+  "updatedBy": "itc_cluster"
+},
+{
+  "_id": {
+    "$oid": "686eb89093fbe5388cb95adf"
+  },
+  "status": "APPROVED",
+  "resolvedAt": {
+    "$date": "2025-07-09T18:45:01.723Z"
+  },
+  "request": {
+    "dataspaceId": {
+      "$oid": "686eb87e93fbe5388cb95ad3"
+    },
+    "username": "dsa1",
+    "requestDate": {
+      "$date": "2025-07-09T18:44:32.922Z"
+    }
+  },
+  "approve": {
+    "dataspaceId": {
+      "$oid": "682cb65ffa344d72f3989578"
+    },
+    "username": "crownest",
+    "decisionDate": {
+      "$date": "2025-07-09T18:45:01.723Z"
+    }
+  },
+  "createdAt": {
+    "$date": "2025-07-09T18:44:32.922Z"
+  },
+  "createdBy": "dsa1",
+  "updatedAt": {
+    "$date": "2025-07-09T18:45:01.723Z"
+  },
+  "updatedBy": "crownest"
+},
+{
+  "_id": {
+    "$oid": "68751f664fa6ac7b0502b661"
+  },
+  "status": "APPROVED",
+  "resolvedAt": {
+    "$date": "2025-07-14T15:18:03.034Z"
+  },
+  "request": {
+    "dataspaceId": {
+      "$oid": "68751f284fa6ac7b0502b649"
+    },
+    "username": "brian8",
+    "requestDate": {
+      "$date": "2025-07-14T15:16:54.124Z"
+    }
+  },
+  "approve": {
+    "dataspaceId": {
+      "$oid": "685bf3cb1534405201308538"
+    },
+    "username": "alan",
+    "decisionDate": {
+      "$date": "2025-07-14T15:18:03.034Z"
+    }
+  },
+  "createdAt": {
+    "$date": "2025-07-14T15:16:54.124Z"
+  },
+  "createdBy": "brian8",
+  "updatedAt": {
+    "$date": "2025-07-14T15:18:03.034Z"
+  },
+  "updatedBy": "alan"
+},
+{
+  "_id": {
+    "$oid": "68763a5e4fa6ac7b0502b75a"
+  },
+  "status": "APPROVED",
+  "resolvedAt": {
+    "$date": "2025-07-15T11:27:34.364Z"
+  },
+  "request": {
+    "dataspaceId": {
+      "$oid": "68763a124fa6ac7b0502b742"
+    },
+    "username": "brian",
+    "requestDate": {
+      "$date": "2025-07-15T11:24:14.697Z"
+    }
+  },
+  "approve": {
+    "dataspaceId": {
+      "$oid": "685bf3cb1534405201308538"
+    },
+    "username": "alan",
+    "decisionDate": {
+      "$date": "2025-07-15T11:27:34.364Z"
+    }
+  },
+  "createdAt": {
+    "$date": "2025-07-15T11:24:14.697Z"
+  },
+  "createdBy": "brian",
+  "updatedAt": {
+    "$date": "2025-07-15T11:27:34.364Z"
+  },
+  "updatedBy": "alan"
+},
+{
+  "_id": {
+    "$oid": "6882a424731f9411ea470bfc"
+  },
+  "status": "REQUESTED",
+  "resolvedAt": null,
+  "request": {
+    "dataspaceId": {
+      "$oid": "68763a124fa6ac7b0502b742"
+    },
+    "username": "brian",
+    "requestDate": {
+      "$date": "2025-07-24T21:22:44.280Z"
+    }
+  },
+  "approve": {
+    "dataspaceId": {
+      "$oid": "682cae99fa344d72f398956d"
+    },
+    "username": null,
+    "decisionDate": null
+  },
+  "createdAt": {
+    "$date": "2025-07-24T21:22:44.280Z"
+  },
+  "createdBy": "brian",
+  "updatedAt": {
+    "$date": "2025-07-24T21:22:44.280Z"
+  },
+  "updatedBy": "brian"
+},
+{
+  "_id": {
+    "$oid": "6882a4a4731f9411ea470bff"
+  },
+  "status": "REQUESTED",
+  "resolvedAt": null,
+  "request": {
+    "dataspaceId": {
+      "$oid": "68763a124fa6ac7b0502b742"
+    },
+    "username": "brian",
+    "requestDate": {
+      "$date": "2025-07-24T21:24:52.720Z"
+    }
+  },
+  "approve": {
+    "dataspaceId": {
+      "$oid": "682cb65ffa344d72f3989578"
+    },
+    "username": null,
+    "decisionDate": null
+  },
+  "createdAt": {
+    "$date": "2025-07-24T21:24:52.720Z"
+  },
+  "createdBy": "brian",
+  "updatedAt": {
+    "$date": "2025-07-24T21:24:52.720Z"
+  },
+  "updatedBy": "brian"
+},
+{
+  "_id": {
+    "$oid": "68b0c3e272a56cf5055268f9"
+  },
+  "status": "REQUESTED",
+  "resolvedAt": null,
+  "request": {
+    "dataspaceId": {
+      "$oid": "685bf3cb1534405201308538"
+    },
+    "username": "alan",
+    "requestDate": {
+      "$date": "2025-08-28T21:02:26.384Z"
+    }
+  },
+  "approve": {
+    "dataspaceId": {
+      "$oid": "682cae99fa344d72f398956d"
+    },
+    "username": null,
+    "decisionDate": null
+  },
+  "createdAt": {
+    "$date": "2025-08-28T21:02:26.384Z"
+  },
+  "createdBy": "alan",
+  "updatedAt": {
+    "$date": "2025-08-28T21:02:26.384Z"
+  },
+  "updatedBy": "alan"
+},
+{
+  "_id": {
+    "$oid": "68c95dac918777ffbb2598a8"
+  },
+  "status": "REQUESTED",
+  "resolvedAt": null,
+  "request": {
+    "dataspaceId": {
+      "$oid": "682cb65ffa344d72f3989578"
+    },
+    "username": "crownest",
+    "requestDate": {
+      "$date": "2025-09-16T12:53:00.631Z"
+    }
+  },
+  "approve": {
+    "dataspaceId": {
+      "$oid": "685bf87a1534405201308594"
+    },
+    "username": null,
+    "decisionDate": null
+  },
+  "createdAt": {
+    "$date": "2025-09-16T12:53:00.631Z"
+  },
+  "createdBy": "crownest",
+  "updatedAt": {
+    "$date": "2025-09-16T12:53:00.631Z"
+  },
+  "updatedBy": "crownest"
+}]

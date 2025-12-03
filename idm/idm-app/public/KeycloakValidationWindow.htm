@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" />
+  <link rel="icon" href="/idm/favicon.ico">
+  <title>DS2 Identity Manager - Keycloak validator</title>
+</head>
+<body>
+  <noscript>
+    <strong>We're sorry but <%= htmlWebpackPlugin.options.title %> doesn't work properly without JavaScript enabled. Please enable it to continue.</strong>
+  </noscript>
+  <div id="app">
+    This is a placehodler for Keycloak validation.
+  </div>
+  <!-- built files will be auto injected -->
+  <!--<script type="module" src="/idm/scripts/keycloak.26.2.0.min.js"></script>-->
+  <script type="module">
+    /*import Keycloak from "https://cdn.jsdelivr.net/npm/keycloak-js@26.2.0/lib/keycloak.min.js";*/
+    import Keycloak from "/idm/npm/keycloak-js@26.2.0/lib/keycloak.min.js";
+
+    var KeycloakConstants = {
+      TOKEN: 'ds2-keycloak-token',
+      REFRESH_TOKEN: 'ds2-keycloak-refresh',
+      URL: 'ds2-keycloak-url',
+      REALM: 'ds2-keycloak-realm',
+      CLIENT_ID: 'ds2-keycloak-client-id'
+    };
+
+    var ResultStatus = {
+      SUCCESS: 'success',
+      FAILURE: 'failure',
+      ERROR: 'error'
+    };
+
+    window.addEventListener('load', function () {
+      document.getElementById('app').innerHTML = '<p>Keycloak validation in progress...</p>';
+
+      var url = localStorage.getItem(KeycloakConstants.URL);
+      var realm = localStorage.getItem(KeycloakConstants.REALM);
+      var clientId = localStorage.getItem(KeycloakConstants.CLIENT_ID);
+
+      console.log('Keycloak URL:', url);
+      console.log('Keycloak Realm:', realm);
+      console.log('Keycloak ClientId:', clientId);
+
+      try {
+        var keycloak = new Keycloak({
+          url: url,
+          realm: realm,
+          clientId: clientId
+        });
+        document.getElementById('app').innerHTML = '<p>Keycloak initializing finished...</p>';
+
+        keycloak.init({ onLoad: 'login-required', checkLoginIframe: false })
+          .then(authenticated => {
+            if (authenticated) {
+              console.log('Keycloak authenticated successfully');
+              document.getElementById('app').innerHTML = '<p>Keycloak authenticated successfully. You can close this window.</p>';
+
+              console.log('Keycloak token:', keycloak.token);
+              localStorage.setItem(KeycloakConstants.TOKEN, keycloak.token);
+              console.log('Keycloak refresh token:', keycloak.refreshToken);
+              localStorage.setItem(KeycloakConstants.REFRESH_TOKEN, keycloak.refreshToken);
+
+              window.opener.parent.postMessage(ResultStatus.SUCCESS, window.location);
+              //console.log("window.opener.location: ", window.opener.location);
+              window.close();
+
+            } else {
+              console.warn('Keycloak authentication failed');
+              document.getElementById('app').innerHTML = '<p>Keycloak authentication failed. Please try again.</p>';
+              window.opener.parent.postMessage(ResultStatus.FAILURE, window.location);
+              //console.log("window.opener.location: ", window.opener.location);
+              window.close();
+            }
+          })
+          .catch(error => {
+            console.error('Keycloak initialization error:', error);
+            document.getElementById('app').innerHTML = '<p>Error authenticating Keycloak. Please check the console for details.</p>';
+            window.opener.parent.postMessage(ResultStatus.FAILURE, window.location);
+            //console.log("window.opener.location: ", window.opener.location);
+            window.close();
+          });
+      }
+      catch (e) {
+        console.error('Keycloak initialization failed:', e);
+        document.getElementById('app').innerHTML = '<p>Error initializing Keycloak. Please check the console for details.</p>';
+        window.opener.parent.postMessage(ResultStatus.FAILURE, window.location);
+        window.close();
+      }
+    });
+
+  </script>
+</body>
+</html>
+

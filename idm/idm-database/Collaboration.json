@@ -1,0 +1,330 @@
+[{
+  "_id": {
+    "$oid": "6852e3e0be67ff1130ad0f3f"
+  },
+  "establishedAt": {
+    "$date": "2025-06-18T16:05:52.551Z"
+  },
+  "expirationDate": {
+    "$date": "2026-06-18T16:05:52.551Z"
+  },
+  "status": "CANCELLED",
+  "dataspaceA": {
+    "$oid": "682cb65ffa344d72f3989578"
+  },
+  "dataspaceB": {
+    "$oid": "682cae99fa344d72f398956d"
+  },
+  "collaborationRequestId": {
+    "$oid": "6852e3cebe67ff1130ad0f35"
+  },
+  "createdAt": {
+    "$date": "2025-06-18T16:05:52.551Z"
+  },
+  "updatedAt": {
+    "$date": "2025-06-18T21:20:15.301Z"
+  },
+  "cancelledBy": "crownest",
+  "updatedBy": "crownest"
+},
+{
+  "_id": {
+    "$oid": "68540b5815344052013084d5"
+  },
+  "establishedAt": {
+    "$date": "2025-06-19T13:06:32.354Z"
+  },
+  "expirationDate": {
+    "$date": "2026-06-19T13:06:32.354Z"
+  },
+  "status": "ACTIVE",
+  "dataspaceA": {
+    "$oid": "682cb65ffa344d72f3989578"
+  },
+  "dataspaceB": {
+    "$oid": "682cae99fa344d72f398956d"
+  },
+  "collaborationRequestId": {
+    "$oid": "68540b0015344052013084c0"
+  },
+  "createdAt": {
+    "$date": "2025-06-19T13:06:32.354Z"
+  },
+  "updatedAt": {
+    "$date": "2025-06-19T13:06:32.354Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "685bf92c15344052013085ab"
+  },
+  "establishedAt": {
+    "$date": "2025-06-25T13:27:08.077Z"
+  },
+  "expirationDate": {
+    "$date": "2026-06-25T13:27:08.077Z"
+  },
+  "status": "CANCELLED",
+  "dataspaceA": {
+    "$oid": "685bf87a1534405201308594"
+  },
+  "dataspaceB": {
+    "$oid": "685bf3cb1534405201308538"
+  },
+  "collaborationRequestId": {
+    "$oid": "685bf8ba15344052013085a0"
+  },
+  "createdAt": {
+    "$date": "2025-06-25T13:27:08.077Z"
+  },
+  "updatedAt": {
+    "$date": "2025-06-26T09:50:20.491Z"
+  },
+  "cancelledBy": "brian1",
+  "updatedBy": "brian1"
+},
+{
+  "_id": {
+    "$oid": "685d18125cd2dc6eeac5fbc8"
+  },
+  "establishedAt": {
+    "$date": "2025-06-26T09:51:14.011Z"
+  },
+  "expirationDate": {
+    "$date": "2026-06-26T09:51:14.011Z"
+  },
+  "status": "ACTIVE",
+  "dataspaceA": {
+    "$oid": "685bf3cb1534405201308538"
+  },
+  "dataspaceB": {
+    "$oid": "685bf87a1534405201308594"
+  },
+  "collaborationRequestId": {
+    "$oid": "685d17ec5cd2dc6eeac5fbb8"
+  },
+  "createdAt": {
+    "$date": "2025-06-26T09:51:14.011Z"
+  },
+  "updatedAt": {
+    "$date": "2025-06-26T09:51:14.011Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "685d31165cd2dc6eeac5fc31"
+  },
+  "establishedAt": {
+    "$date": "2025-06-26T11:37:58.936Z"
+  },
+  "expirationDate": {
+    "$date": "2026-06-26T11:37:58.936Z"
+  },
+  "status": "ACTIVE",
+  "dataspaceA": {
+    "$oid": "685d303c5cd2dc6eeac5fc0c"
+  },
+  "dataspaceB": {
+    "$oid": "685bf3cb1534405201308538"
+  },
+  "collaborationRequestId": {
+    "$oid": "685d30745cd2dc6eeac5fc18"
+  },
+  "createdAt": {
+    "$date": "2025-06-26T11:37:58.936Z"
+  },
+  "updatedAt": {
+    "$date": "2025-06-26T11:37:58.936Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6863c5c242f1731caa0d7bd6"
+  },
+  "establishedAt": {
+    "$date": "2025-07-01T11:25:54.175Z"
+  },
+  "expirationDate": {
+    "$date": "2026-07-01T11:25:54.175Z"
+  },
+  "status": "ACTIVE",
+  "dataspaceA": {
+    "$oid": "6863c4f542f1731caa0d7bad"
+  },
+  "dataspaceB": {
+    "$oid": "685bf3cb1534405201308538"
+  },
+  "collaborationRequestId": {
+    "$oid": "6863c51842f1731caa0d7bc5"
+  },
+  "createdAt": {
+    "$date": "2025-07-01T11:25:54.175Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-01T11:25:54.175Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "686ba2bf42f1731caa0d7d9f"
+  },
+  "establishedAt": {
+    "$date": "2025-07-07T10:34:39.495Z"
+  },
+  "expirationDate": {
+    "$date": "2026-07-07T10:34:39.495Z"
+  },
+  "status": "ACTIVE",
+  "dataspaceA": {
+    "$oid": "686ba1fd42f1731caa0d7d77"
+  },
+  "dataspaceB": {
+    "$oid": "685bf3cb1534405201308538"
+  },
+  "collaborationRequestId": {
+    "$oid": "686ba22e42f1731caa0d7d8f"
+  },
+  "createdAt": {
+    "$date": "2025-07-07T10:34:39.495Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-07T10:34:39.495Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "686eb7a193fbe5388cb95ab1"
+  },
+  "establishedAt": {
+    "$date": "2025-07-09T18:40:33.821Z"
+  },
+  "expirationDate": {
+    "$date": "2026-07-09T18:40:33.821Z"
+  },
+  "status": "ACTIVE",
+  "dataspaceA": {
+    "$oid": "685bf3cb1534405201308538"
+  },
+  "dataspaceB": {
+    "$oid": "682cb65ffa344d72f3989578"
+  },
+  "collaborationRequestId": {
+    "$oid": "685bf48d1534405201308550"
+  },
+  "createdAt": {
+    "$date": "2025-07-09T18:40:33.821Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-09T18:40:33.821Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "686eb8ad93fbe5388cb95ae9"
+  },
+  "establishedAt": {
+    "$date": "2025-07-09T18:45:01.723Z"
+  },
+  "expirationDate": {
+    "$date": "2026-07-09T18:45:01.723Z"
+  },
+  "status": "ACTIVE",
+  "dataspaceA": {
+    "$oid": "686eb87e93fbe5388cb95ad3"
+  },
+  "dataspaceB": {
+    "$oid": "682cb65ffa344d72f3989578"
+  },
+  "collaborationRequestId": {
+    "$oid": "686eb89093fbe5388cb95adf"
+  },
+  "createdAt": {
+    "$date": "2025-07-09T18:45:01.723Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-09T18:45:01.723Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "686eb8d593fbe5388cb95af4"
+  },
+  "establishedAt": {
+    "$date": "2025-07-09T18:45:41.624Z"
+  },
+  "expirationDate": {
+    "$date": "2026-07-09T18:45:41.624Z"
+  },
+  "status": "ACTIVE",
+  "dataspaceA": {
+    "$oid": "682cb65ffa344d72f3989578"
+  },
+  "dataspaceB": {
+    "$oid": "682cbfe3fa344d72f3989594"
+  },
+  "collaborationRequestId": {
+    "$oid": "686eb79393fbe5388cb95aae"
+  },
+  "createdAt": {
+    "$date": "2025-07-09T18:45:41.624Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-09T18:45:41.624Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68751fab4fa6ac7b0502b66b"
+  },
+  "establishedAt": {
+    "$date": "2025-07-14T15:18:03.034Z"
+  },
+  "expirationDate": {
+    "$date": "2026-07-14T15:18:03.034Z"
+  },
+  "status": "CANCELLED",
+  "dataspaceA": {
+    "$oid": "68751f284fa6ac7b0502b649"
+  },
+  "dataspaceB": {
+    "$oid": "685bf3cb1534405201308538"
+  },
+  "collaborationRequestId": {
+    "$oid": "68751f664fa6ac7b0502b661"
+  },
+  "createdAt": {
+    "$date": "2025-07-14T15:18:03.034Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-14T16:26:40.225Z"
+  },
+  "cancelledBy": "alan",
+  "updatedBy": "alan"
+},
+{
+  "_id": {
+    "$oid": "68763b264fa6ac7b0502b793"
+  },
+  "establishedAt": {
+    "$date": "2025-07-15T11:27:34.364Z"
+  },
+  "expirationDate": {
+    "$date": "2026-07-15T11:27:34.364Z"
+  },
+  "status": "ACTIVE",
+  "dataspaceA": {
+    "$oid": "68763a124fa6ac7b0502b742"
+  },
+  "dataspaceB": {
+    "$oid": "685bf3cb1534405201308538"
+  },
+  "collaborationRequestId": {
+    "$oid": "68763a5e4fa6ac7b0502b75a"
+  },
+  "createdAt": {
+    "$date": "2025-07-15T11:27:34.364Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-15T11:27:34.364Z"
+  }
+}]

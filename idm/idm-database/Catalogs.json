@@ -1,0 +1,311 @@
+[{
+  "_id": {
+    "$oid": "6835e807b1841c8da9c7c334"
+  },
+  "name": "Industries",
+  "catalogType": "INDUSTRY",
+  "description": "Global Industry Classification Standard (GICS) Sectors and Industries",
+  "parentId": null,
+  "items": [
+    {
+      "value": "101010",
+      "text": "Energy Equipment & Services"
+    },
+    {
+      "value": "101020",
+      "text": "Oil, Gas & Consumable Fuels"
+    },
+    {
+      "value": "151010",
+      "text": "Chemicals"
+    },
+    {
+      "value": "151020",
+      "text": "Construction Materials"
+    },
+    {
+      "value": "151030",
+      "text": "Containers & Packaging"
+    },
+    {
+      "value": "151040",
+      "text": "Metals & Mining"
+    },
+    {
+      "value": "151050",
+      "text": "Paper & Forest Products"
+    },
+    {
+      "value": "201010",
+      "text": "Aerospace & Defense"
+    },
+    {
+      "value": "201020",
+      "text": "Building Products"
+    },
+    {
+      "value": "201030",
+      "text": "Construction & Engineering"
+    },
+    {
+      "value": "201040",
+      "text": "Electrical Equipment"
+    },
+    {
+      "value": "201050",
+      "text": "Industrial Conglomerates"
+    },
+    {
+      "value": "201060",
+      "text": "Machinery"
+    },
+    {
+      "value": "201070",
+      "text": "Trading Companies & Distributors"
+    },
+    {
+      "value": "202010",
+      "text": "Commercial Services & Supplies"
+    },
+    {
+      "value": "202020",
+      "text": "Professional Services"
+    },
+    {
+      "value": "203010",
+      "text": "Air Freight & Logistics"
+    },
+    {
+      "value": "203020",
+      "text": "Passenger Airlines"
+    },
+    {
+      "value": "203030",
+      "text": "Marine Transportation"
+    },
+    {
+      "value": "203040",
+      "text": "Ground Transportation"
+    },
+    {
+      "value": "203050",
+      "text": "Transportation Infrastructure"
+    },
+    {
+      "value": "251010",
+      "text": "Automobile Components"
+    },
+    {
+      "value": "251020",
+      "text": "Automobiles"
+    },
+    {
+      "value": "252010",
+      "text": "Household Durables"
+    },
+    {
+      "value": "252020",
+      "text": "Leisure Products"
+    },
+    {
+      "value": "252030",
+      "text": "Textiles, Apparel & Luxury Goods"
+    },
+    {
+      "value": "253010",
+      "text": "Hotels, Restaurants & Leisure"
+    },
+    {
+      "value": "253020",
+      "text": "Diversified Consumer Services"
+    },
+    {
+      "value": "255010",
+      "text": "Distributors"
+    },
+    {
+      "value": "255030",
+      "text": "Broadline Retail"
+    },
+    {
+      "value": "255040",
+      "text": "Specialty Retail"
+    },
+    {
+      "value": "301010",
+      "text": "Consumer Staples Distribution & Retail"
+    },
+    {
+      "value": "302010",
+      "text": "Beverages"
+    },
+    {
+      "value": "302020",
+      "text": "Food Products"
+    },
+    {
+      "text": "Agriculture",
+      "value": "30202010"
+    },
+    {
+      "value": "302030",
+      "text": "Tobacco"
+    },
+    {
+      "value": "303010",
+      "text": "Household Products"
+    },
+    {
+      "value": "303020",
+      "text": "Personal Care Products"
+    },
+    {
+      "value": "351010",
+      "text": "Health Care Equipment & Supplies"
+    },
+    {
+      "value": "351020",
+      "text": "Health Care Provvalueers & Services"
+    },
+    {
+      "value": "351030",
+      "text": "Health Care Technology"
+    },
+    {
+      "value": "352010",
+      "text": "Biotechnology"
+    },
+    {
+      "value": "352020",
+      "text": "Pharmaceuticals"
+    },
+    {
+      "value": "352030",
+      "text": "Life Sciences Tools & Services"
+    },
+    {
+      "value": "401010",
+      "text": "Banks"
+    },
+    {
+      "value": "402010",
+      "text": "Financial Services"
+    },
+    {
+      "value": "402020",
+      "text": "Consumer Finance"
+    },
+    {
+      "value": "402030",
+      "text": "Capital Markets"
+    },
+    {
+      "value": "402040",
+      "text": "Mortgage Real Estate Investment Trusts (REITs)"
+    },
+    {
+      "value": "403010",
+      "text": "Insurance"
+    },
+    {
+      "value": "451020",
+      "text": "IT Services"
+    },
+    {
+      "value": "451030",
+      "text": "Software"
+    },
+    {
+      "value": "452010",
+      "text": "Communications Equipment"
+    },
+    {
+      "value": "452020",
+      "text": "Technology Hardware, Storage & Peripherals"
+    },
+    {
+      "value": "452030",
+      "text": "Electronic Equipment, Instruments & Components"
+    },
+    {
+      "value": "453010",
+      "text": "Semiconductors & Semiconductor Equipment"
+    },
+    {
+      "value": "501010",
+      "text": "Diversified Telecommunication Services"
+    },
+    {
+      "value": "501020",
+      "text": "Wireless Telecommunication Services"
+    },
+    {
+      "value": "502010",
+      "text": "Media"
+    },
+    {
+      "value": "502020",
+      "text": "Entertainment"
+    },
+    {
+      "value": "502030",
+      "text": "Interactive Media & Services"
+    },
+    {
+      "value": "551010",
+      "text": "Electric Utilities"
+    },
+    {
+      "value": "551020",
+      "text": "Gas Utilities"
+    },
+    {
+      "value": "551030",
+      "text": "Multi-Utilities"
+    },
+    {
+      "value": "551040",
+      "text": "Water Utilities"
+    },
+    {
+      "value": "551050",
+      "text": "Independent Power and Renewable Electricity Producers"
+    },
+    {
+      "value": "601010",
+      "text": "Diversified REITs"
+    },
+    {
+      "value": "601025",
+      "text": "Industrial REITs"
+    },
+    {
+      "value": "601030",
+      "text": "Hotel & Resort REITs"
+    },
+    {
+      "value": "601040",
+      "text": "Office REITs"
+    },
+    {
+      "value": "601050",
+      "text": "Health Care REITs"
+    },
+    {
+      "value": "601060",
+      "text": "Resvalueential REITs"
+    },
+    {
+      "value": "601070",
+      "text": "Retail REITs"
+    },
+    {
+      "value": "601080",
+      "text": "Specialized REITs"
+    },
+    {
+      "value": "602010",
+      "text": "Real Estate Management & Development"
+    }
+  ]
+}]

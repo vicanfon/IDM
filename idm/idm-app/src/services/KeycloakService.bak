@@ -1,0 +1,68 @@
+import Keycloak from "keycloak-js";
+
+let _keycloak = undefined;
+
+/**
+ * Initializes Keycloak. This will prompt you to login.
+ *
+ * @param url
+ * @param clientId
+ * @param realm
+  */
+async function init(url, clientId, realm) {
+
+  var response = {
+    authenticated: false,
+    message: "Keycloak not initialized"
+  };
+
+  try {
+    var  options = {
+      url: url,
+      clientId: clientId,
+      realm: realm,
+      flow: 'implicit'
+    };
+
+    _keycloak = new Keycloak(options);
+
+    response.authenticated = await _keycloak.init({ onLoad: "check-sso" });
+    response.message = "Keycloak initialized successfully";
+
+    console.log("authenticated after Login:", response.authenticated);
+    
+  } catch (error) {
+    console.error("Keycloak init failed:", error);
+    response.authenticated = false;
+    response.message = "Keycloak initialization failed: " + error.message;
+  }
+
+  return response;
+}
+
+/**
+ * Logout user
+ */
+function logout(url) {
+  _keycloak.logout({ redirectUri: url });
+}
+
+/**
+ * Login user
+ */
+function login(url) {
+  _keycloak.login({ redirectUri: url });
+}
+
+function isAuthenticated() {
+  return _keycloak.authenticated;
+}
+
+const KeycloakService = {
+  CallInit: init,
+  CallLogin: login,
+  CallLogout: logout,
+  IsAuthenticated: isAuthenticated
+};
+
+export default KeycloakService;

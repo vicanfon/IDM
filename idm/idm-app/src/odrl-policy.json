@@ -1,0 +1,128 @@
+{
+  "@context": {
+    "odrl": "http://www.w3.org/ns/odrl/2/",
+    "ids": "https://w3id.org/idsa/core/",
+    "xsd": "http://www.w3.org/2001/XMLSchema#",
+    "ex": "http://example.com/vocab#",
+    "dbpedia": "http://dbpedia.org/resource/"
+  },
+  "@type": "odrl:Set",
+  "@id": "http://example.com/policy/beerpolicy-5678",
+  "odrl:profile": "https://w3id.org/idsa/core/v4.1.0",
+  "odrl:uid": "http://example.com/policy/beerpolicy-5678",
+  "odrl:permission": [
+    {
+      "@type": "odrl:Permission",
+      "odrl:uid": "http://example.com/permission/perm-b01",
+      "odrl:target": "http://bavarianbrew.de/data/quality-sensory-hops-2024",
+      "odrl:assigner": "https://bavarianbrew.de/ids/participant",
+      "odrl:assignee": "https://agrigrow.nl/ids/participant",
+      "odrl:action": { "@id": "odrl:use" },
+      "odrl:constraint": [
+        {
+          "@type": "odrl:Constraint",
+          "odrl:leftOperand": { "@id": "ids:purpose" },
+          "odrl:operator": { "@id": "odrl:eq" },
+          "odrl:rightOperand": { "@id": "ids:productImprovement" }
+        },
+        {
+          "@type": "odrl:Constraint",
+          "odrl:leftOperand": { "@id": "odrl:spatial" },
+          "odrl:operator": { "@id": "odrl:partOf" },
+          "odrl:rightOperand": { "@id": "dbpedia:Europe" }
+        },
+        {
+          "@type": "odrl:Constraint",
+          "odrl:leftOperand": { "@id": "ex:dataspaceMembership" },
+          "odrl:operator": { "@id": "odrl:neq" },
+          "odrl:rightOperand": { "@id": "http://example.com/dataspaces/global-beer" }
+        }
+      ]
+    },
+    {
+      "@type": "odrl:Permission",
+      "odrl:uid": "http://example.com/permission/perm-b02",
+      "odrl:target": "http://bavarianbrew.de/data/quality-sensory-hops-2024",
+      "odrl:assigner": "https://bavarianbrew.de/ids/participant",
+      "odrl:assignee": "https://agrigrow.nl/ids/participant",
+      "odrl:action": { "@id": "odrl:derive" },
+      "odrl:constraint": [
+        {
+          "@type": "odrl:Constraint",
+          "odrl:leftOperand": { "@id": "odrl:spatial" },
+          "odrl:operator": { "@id": "odrl:partOf" },
+          "odrl:rightOperand": { "@id": "dbpedia:Europe" }
+        },
+        {
+          "@type": "odrl:Constraint",
+          "odrl:leftOperand": { "@id": "ex:dataspaceMembership" },
+          "odrl:operator": { "@id": "odrl:neq" },
+          "odrl:rightOperand": { "@id": "http://example.com/dataspaces/global-beer" }
+        }
+      ]
+    }
+  ],
+  "odrl:prohibition": [
+    {
+      "@type": "odrl:Prohibition",
+      "odrl:uid": "http://example.com/prohibition/prohib-b01",
+      "odrl:target": "http://bavarianbrew.de/data/quality-sensory-hops-2024",
+      "odrl:assigner": "https://bavarianbrew.de/ids/participant",
+      "odrl:assignee": "https://agrigrow.nl/ids/participant",
+      "odrl:action": { "@id": "odrl:distribute" },
+      "odrl:constraint": [
+        {
+          "@type": "odrl:Constraint",
+          "odrl:leftOperand": { "@id": "odrl:spatial" },
+          "odrl:operator": { "@id": "odrl:partOf" },
+          "odrl:rightOperand": { "@id": "dbpedia:Europe" }
+        },
+        {
+          "@type": "odrl:Constraint",
+          "odrl:leftOperand": { "@id": "ex:dataspaceMembership" },
+          "odrl:operator": { "@id": "odrl:neq" },
+          "odrl:rightOperand": { "@id": "http://example.com/dataspaces/global-beer" }
+        }
+      ]
+    }
+  ],
+  "odrl:obligation": [
+    {
+      "@type": "odrl:Obligation",
+      "odrl:uid": "http://example.com/obligation/obli-b01",
+      "odrl:target": "http://bavarianbrew.de/data/quality-sensory-hops-2024",
+      "odrl:assigner": "https://bavarianbrew.de/ids/participant",
+      "odrl:assignee": "https://agrigrow.nl/ids/participant",
+      "odrl:action": { "@id": "odrl:execute" },
+      "odrl:constraint": [
+        {
+          "@type": "odrl:Constraint",
+          "odrl:leftOperand": { "@id": "ids:action" },
+          "odrl:operator": { "@id": "odrl:eq" },
+          "odrl:rightOperand": "annual-findings-report-2025"
+        },
+        {
+          "@type": "odrl:Constraint",
+          "odrl:leftOperand": { "@id": "odrl:dateTime" },
+          "odrl:operator": { "@id": "odrl:lteq" },
+          "odrl:rightOperand": {
+            "@value": "2025-12-31T23:59:59Z",
+            "@type": "xsd:dateTime"
+          }
+        },
+        {
+          "@type": "odrl:Constraint",
+          "odrl:leftOperand": { "@id": "odrl:spatial" },
+          "odrl:operator": { "@id": "odrl:partOf" },
+          "odrl:rightOperand": { "@id": "dbpedia:Europe" }
+        },
+        {
+          "@type": "odrl:Constraint",
+          "odrl:leftOperand": { "@id": "ex:dataspaceMembership" },
+          "odrl:operator": { "@id": "odrl:neq" },
+          "odrl:rightOperand": { "@id": "http://example.com/dataspaces/global-beer" }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+services:
+
+  mongo:
+    container_name: mongo
+    image: ds2/idm-mongo:0.0.7
+    hostname: mongo
+    restart: unless-stopped
+    ports:
+      - "27017:27017"
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    #command: ["mongod","--replSet","myReplicaSet","--bind_ip_all"]
+    command: ["--replSet", "rs0", "--bind_ip_all", "--port", "27017"]
+    #volumes:
+    #  - ds2_ds2_mongo_data:/data/db
+    #  - ds2_ds2_mongo_config:/data/configdb
+    healthcheck:
+      #test: test $$(echo "rs.initiate({_id:'my-replica-set',members:[{_id:0,host:\"mongo:27017\"},{_id:1,host:\"mongo2:27018\"},{_id:2,host:\"mongo3:27019\"}]}).ok || rs.status().ok" | mongo --port 30001 --quiet) -eq 1
+      test: echo "try { rs.status() } catch (err) { rs.initiate({_id:'rs0',members:[{_id:0,host:'host.docker.internal:27017'}]}) }" | mongosh --port 27017 --quiet
+      interval: 10s
+      timeout: 30s
+      start_period: 0s
+      start_interval: 1s
+      retries: 30
+    logging:
+      options:
+        max-size: "10m"
+        max-file: "3"
+
+networks:
+  default:
+    name: mongo-nw

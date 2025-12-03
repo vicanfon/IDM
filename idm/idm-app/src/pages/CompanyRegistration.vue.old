@@ -1,0 +1,667 @@
+﻿<template>
+  <div class="section-container">
+    <div class="section-section">
+      <div class="form-container" style="max-width: 1084px">
+        <h2 class="form-title">Link Company to Dataspace.</h2>
+        <form @submit.prevent="submitForm" class="registration-form">
+          <div class="form-grid">
+            <p class="description">
+              <span class="bold">Organization:</span> {{ form.name }} <!--Get it from User logged in--> <br />
+            </p>
+            <p class="description">
+              <span class="bold">Responsible Name:</span> {{ form.responsible.name }} <!--Get it from User logged in--><br />
+            </p>
+            <p class="description">
+              <span class="bold">Responsible Email:</span> {{ form.responsible.email }} <!--Get it from User logged in--><br />
+            </p>
+            <p class="description">
+              <span v-if="fnHasValue(form.did)"><span class="bold">DID:</span> {{ form.did }}<br /></span>
+            </p>
+            <p class="description">
+              <span v-if="fnHasValue(form.dataspaceId)"><span class="bold">Dataspace:</span> {{ fnDataspaceName(form.dataspaceId) }}</span>
+            </p>
+          </div>
+          <div class="form-grid">
+            <div class="form-group" v-if="canRequest">
+              <label class="form-label bold">Dataspace</label>
+              <span v-if="v$.form.dataspaceId.$error" class="text-red-600 text-sm">The Dataspace is required.</span>
+              <select id="datatspaceId" v-model="form.dataspaceId" class="form-input" required>
+                <option v-for="dataspace in connections" :key="dataspace.id" :value="dataspace.id">
+                  {{ dataspace.name }}
+                </option>
+              </select>
+            </div>
+            <!--<div class="form-group">
+      <label class="form-label">Organization DID:</label>
+      <input v-model="form.did" type="text" class="form-input" required>
+    </div>-->
+            <!--Here we will put additiona values--->
+            <div v-for="(property, index) in entityProperties" :key="index" class="form-group">
+              <label class="form-label">{{ property.text }}</label>
+              <textarea v-if="property.htmlControl=='textarea'" v-model="property.value" class="form-input" rows="3"></textarea>
+              <input v-if="property.htmlControl=='input-email'" v-model="property.value" type="email" class="form-input" />
+              <input v-if="property.htmlControl=='input-text'" v-model="property.value" type="text" class="form-input" />
+            </div>
+          </div>
+          <!-- Validation Method Button and Modal -->
+          <div class="form-group" v-if="canRequest">
+            <label class="form-label bold">Dataspace Membership Method</label>
+            <button type="button" class="select-method-btn" @click="showValidationModal = true">
+              <span v-if="!form.validationMethod">Select Dataspace Membership Method</span>
+              <span v-else>{{ getValidationMethodLabel(form.validationMethod) }}</span>
+              <span class="edit-icon">✏️</span>
+            </button>
+            <span v-if="v$.form.validationMethod.$error" class="text-red-600 text-sm block mt-1">The Validation Method is required.</span>
+          </div>
+          <button v-if="canRequest" type="button" class="submit-btn" @click="fnSubmitForm">Validate Dataspace Membership</button>
+          <div v-if="!canRequest && !fnHasValue(form.dataspaceId)" class="status requested"> Waiting for Validation...</div>
+          <!--<button type="button" class="submit-btn" @click="fnValidateDid">Validate DID</button>-->
+          <button type="button" class="secondary-btn" @click="fnBack">Back</button>
+        </form>
+      </div>
+    </div>
+    <div v-if="requestList.length > 0" class="section-section">
+      <div class="section-header" @click="fnToggleRequestsHistory">
+        <h2 class="section-title">Dataspace Requests History</h2>
+        <div v-if="requestList.length > 0" class="section-state toggle-icon">{{ expandDetails ? '▲' : '▼' }}</div>
+      </div>
+      <div v-if="requestList.length === 0" class="empty-state">
+        <p>No Requests found.</p>
+      </div>
+      <div v-if="expandDetails && requestList.length > 0" class="section-list">
+        <div v-for="request in requestList"
+             :key="request.id"
+             class="section-card">
+          <div class="card-header">
+            <h3 class="section-id">Request ID: {{ request.id }}</h3>
+            <span class="status" :class="request.status.toLowerCase()">{{ request.status }}</span>
+          </div>
+          <div class="section-details">
+            <div class="detail-group">
+              <label>Dataspace:</label>
+              <p>{{ request.dataspace[0].name }}</p>
+            </div>
+            <div class="detail-group">
+              <label>Requested Date:</label>
+              <p>{{ fnFormatDate(request.requestedDate) }}</p>
+            </div>
+            <div class="detail-group">
+              <label>Response Date</label>
+              <p>{{ fnFormatDate(request.responseDate) }}</p>
+            </div>
+            <div v-if="request.status=='REJECTED'" class="detail-group">
+              <label>Reject reason</label>
+              <p>{{ request.rejectReason }}</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+  <!-- Validation Method Modal -->
+  <div v-if="showValidationModal" class="modal-overlay" @click.self="showValidationModal = false">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3>Select Validation Method</h3>
+        <button class="close-btn" @click="showValidationModal = false">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div class="form-group">
+          <label class="form-label bold">Validation Method</label>
+          <select id="validationMethod" v-model="form.validationMethod" class="form-input" required>
+            <option value="">-- Select a method --</option>
+            <option value="dataspace_authority">Validated by dataspace authority</option>
+            <option value="daps">Dynamic Attribute Provisioning Service</option>
+            <option value="did">DID</option>
+            <option value="keycloak">Keycloak</option>
+          </select>
+        </div>
+
+        <!-- Validation Method Specific Fields -->
+        <div class="validation-fields">
+          <div class="form-group" v-if="form.validationMethod === 'dataspace_authority'">
+            <label class="form-label">Dataspace Authority Email</label>
+            <input type="text" v-model="form.validationData.authorityEmail" class="form-input" readonly />
+          </div>
+
+          <div v-if="form.validationMethod === 'daps'">
+            <div class="form-group">
+              <label class="form-label">DAT Token</label>
+              <textarea v-model="form.validationData.datToken" class="form-input" rows="3" required></textarea>
+            </div>
+            <div class="form-group">
+              <label class="form-label">DAPS Issuer URL</label>
+              <input type="text" v-model="form.validationData.dapsIssuer" class="form-input" required />
+            </div>
+          </div>
+
+          <div v-if="form.validationMethod === 'did'">
+            <div class="form-group">
+              <label class="form-label">DID URL</label>
+              <input type="text" v-model="form.validationData.did" class="form-input" required />
+            </div>
+          </div>
+
+          <div v-if="form.validationMethod === 'keycloak'">
+            <div class="form-group">
+              <label class="form-label">Keycloak Server URL</label>
+              <input type="text" v-model="form.validationData.keycloakUrl" class="form-input" required />
+            </div>
+            <div class="form-group">
+              <label class="form-label">Realm</label>
+              <input type="text" v-model="form.validationData.keycloakRealm" class="form-input" required />
+            </div>
+            <div class="form-group">
+              <label class="form-label">Client ID</label>
+              <input type="text" v-model="form.validationData.keycloakClientId" class="form-input" required />
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" @click="showValidationModal = false">Cancel</button>
+        <button type="button" class="btn btn-primary" @click="saveValidationMethod">Save</button>
+      </div>
+    </div>
+  </div>
+  <toast-component :show="toast.show" :title="toast.title"
+                   :message="toast.message" :severity="toast.severity"
+                   @onClose="fnCloseToast">
+  </toast-component>
+
+</template>
+
+<script>
+  //import { required, helpers, requiredIf, email} from '@vuelidate/validators';
+  import useVuelidate from '@vuelidate/core';
+  import { required } from '@vuelidate/validators';
+
+  // import { localStorageService } from "@/services/LocalStorageService.js";
+  import { userService } from "@/services/UserService.js";
+  import { arrayHasValue, stringHasValue, formatDateToLocale } from "@/utils/Utils.js";
+
+  import Constants from "@/utils/Constants.js";
+  import ToastComponent from "@/components/ToastComponent.vue";
+
+  // Regular expression for a valid DID Web (e.g., did:web:example.com)
+  // const didWebPattern = helpers.regex('didWebPattern', /^did:web:[a-zA-Z0-9-]+(\.[a-zA-Z0-9-]+)*$/);
+
+  export default {
+    emits: ["updateEvent"],
+    components: {
+      ToastComponent
+    },
+    setup() {
+      return { v$: useVuelidate() };
+    },
+    //setup() {
+    //  return { v$: useVuelidate({ $scope: "company-link" }) }
+    //},
+    props: {
+      kUser: Object,
+    },
+    data() {
+      return {
+        form: {
+          id: undefined,
+          dataspaceId: undefined,
+          name: '',
+          did: '',
+          responsible: {
+            name: '',
+            email: ''
+          },
+          validated: false,
+          validationMethod: ""
+        },
+        connections: [],
+        success: false,
+        currentUser: {},
+        dataspace: {},
+        toast: {
+          show: false,
+          title: "",
+          message: "",
+          severity: ""
+        },
+        entityProperties: [],
+        requestList: [],
+        expandDetails: false,
+        canRequest: true
+      }
+    },
+    watch: {
+      kUser(newValue) {
+        console.log("kUser:", newValue);
+        if (newValue && newValue["authenticated"]) {
+          this.fnLoad();
+        }
+      }
+    },
+    validations() {
+      return {
+        form: {
+          dataspaceId: { required },
+          validationMethod: { required }
+        }
+      };
+    },
+    mounted() {
+      if (this.kUser && this.kUser["authenticated"]) {
+        this.fnLoad();
+      }
+    },
+    methods: {
+      fnLoad() {
+        console.log("fnLoad");
+        userService.getUser(this.$apiBase).then(user => {
+          console.log("user:", user);
+          this.currentUser = user;
+          this.fnLoadDataspaces();
+          if (this.currentUser && stringHasValue(this.currentUser["organizationId"])) {
+            this.fnLoadOrganization(this.currentUser["organizationId"]);
+            this.fnLoadRequests(Constants.MembershipRequestQuery.ORGANIZATION, this.currentUser["organizationId"]);
+          }
+          else {
+            this.form.responsible.name = `${this.currentUser["firstName"]} ${this.currentUser["lastName"]}`;
+            this.form.responsible.email = this.currentUser["email"];
+            
+            console.log(this.kUser);
+            if (arrayHasValue(this.kUser["tokenParsed"]["organization"])){
+              this.form.name = this.kUser["tokenParsed"]["organization"][0];
+            }
+
+            this.fnLoadCustomProperties();
+
+            // TODO: We need to validate that there is a request from the user linked to this organization.
+            this.fnLoadRequests(Constants.MembershipRequestQuery.USER, this.currentUser["username"]);
+          }
+        }).catch(error => {
+          this.fnShowToast("Unexpected error.", "Error when loading 'User' data.", Constants.ToastValues.DANGER);
+          console.error(error);
+        });
+      },
+      async fnLoadDataspaces() {
+
+        // Load dataspace from API
+        this.$axios.doGet(this.$apiBase + '/dataspaces/list')
+          .then(response => {
+            //console.log(response);
+            this.connections = response;
+          })
+          .catch(error => {
+            this.fnShowToast("Unexpected error.", "Error when loading the available Dataspaces.", Constants.ToastValues.DANGER);
+            console.error(error.response);
+          });
+      },
+      fnLoadOrganization(orgId) {
+        this.$axios.doGet(`${this.$apiBase}/organizations/get/${orgId}`)
+          .then(response => {
+            //console.log(response);
+            this.form = response;
+            // Ensure validationMethod and validationData are initialized if not present
+            if (!this.form.validationMethod) {
+              this.form.validationMethod = 'dataspace_authority';
+            }
+            if (!this.form.validationData) {
+              this.form.validationData = {
+                authorityEmail: '',
+                datToken: '',
+                dapsIssuer: 'http://localhost/auth',
+                did: '',
+                keycloakUrl: '',
+                keycloakRealm: '',
+                keycloakClientId: ''
+              };
+            }
+            this.fnLoadCustomProperties();
+            // Update authority email if dataspace is selected
+            if (this.form.dataspaceId) {
+              this.fnUpdateAuthorityEmail(this.form.dataspaceId);
+            }
+          })
+          .catch(error => {
+            this.fnShowToast("Unexpected error.", "Error when loading the Organization information.", Constants.ToastValues.DANGER);
+            console.error(error.response);
+          });
+      },
+      fnLoadRequests(queryType, entityId) {
+        this.requestList = [];
+        //this.$axios.doGet(`${this.$apiBase}/membership-request/list/${Constants.MembershipRequestQuery.ORGANIZATION}/${this.currentUser["organizationId"]}/ALL`)
+        let url = `${this.$apiBase}/membership-request/list/${ queryType }/${ entityId }/ALL`;
+        console.log("URL:", url);
+        this.$axios.doGet(url)
+          .then(response => {
+            console.log("fnLoadRequests:", response);
+            this.requestList = response;
+            if (arrayHasValue(response)) {
+              this.requestList.forEach((request) => {
+                console.log("Membership Request", request);
+                this.canRequest = this.canRequest && Constants.MembershipRequestStatus.REJECTED == request["status"];
+              });
+            }
+          })
+          .catch(error => {
+            this.fnShowToast("Unexpected error.", "Error when loading the available Dataspaces.", Constants.ToastValues.DANGER);
+            console.error(error.response);
+          });
+      },
+      formatDate(timestamp) {
+        return new Date(timestamp).toLocaleString();
+      },
+      generateToken() {
+        return Math.random().toString(36).substr(2, 9);
+      },
+      fnUpdate(event) {
+        this.fnSubmitForm(event, true);
+      },
+      fnSubmitForm(event, update) {
+        this.v$.$validate()
+          .then((result) => {
+            console.log("Validate result: ", result);
+            // Form is valid, proceed with submission
+
+            if (result) {
+              let entity = this.fnGetEntity();
+              
+              entity["dataspaceId"] = undefined;
+              update = update == undefined ? stringHasValue(this.form.id) : update;
+
+              var url = update ? `${this.$apiBase}/organizations/update` : `${this.$apiBase}/organizations/insert`;
+
+              console.log(update, url);
+              this.$axios.doPost(url, entity)
+                .then(response => {
+                  console.log(response);
+
+                  if (!update) {
+                    //this.fnShowToast("Update Successful.", "The Organization was updated successfully.", Constants.ToastValues.INFO);
+                  //}
+                  //else {
+                    this.form.id = response.insertedId;
+                    this.form.did = response.did;
+                    //localStorageService.setUserCompany(response.insertedId);
+                  }
+                  //Insert Request Membership
+                  let requestUrl = `${this.$apiBase}/membership-request/request`;
+                  let requestEntity = {
+                    organizationId: this.form.id,
+                    requestedBy: this.currentUser["username"],
+                    dataspaceId: this.form.dataspaceId,
+                  };
+                  this.$axios.doPost(requestUrl, requestEntity)
+                    .then(response => {
+                      console.log("Request to the Dataspace response:", response);
+                      this.fnShowToast("Request Successful.", "The Request to the Dataspace has been sent.", Constants.ToastValues.INFO);
+                      this.fnLoad();
+                    })
+                    .catch(error => {
+                    this.fnShowToast("Unexpected error.", "Error when requesting dataspace membership.", Constants.ToastValues.DANGER);
+                    console.log(error);
+                    this.fnLoad();
+                  });
+                })
+                .catch(error => {
+                  this.fnShowToast("Unexpected error.", "Error when requesting dataspace membership.", Constants.ToastValues.DANGER);
+                  console.log(error);
+                });
+            }
+            else {
+              console.log(this.v$.$errors);
+            }
+          })
+          .catch(error => {
+            console.log(error);
+          });
+      },
+      fnGetEntity() {
+        let properties = {};
+
+        if (arrayHasValue(this.entityProperties)) {
+          this.entityProperties.forEach((property) => {
+            properties[property.name] = property.value;
+          });
+        }
+
+        return {
+          ...this.form,
+          properties: properties,
+          updatedBy: this.currentUser["username"]
+        }
+      },
+      async fnValidateDid() {
+        try {
+          this.$axios.doGet(`${this.$apiBase}/organizations/validate-did/${this.form.id}`)
+            .then(response => {
+              //console.log(response);
+              this.form.validated = response.valid;
+              if (response.valid) { 
+                this.fnShowToast("Validation Successful.", "The Organization DID was validated successfully.", Constants.ToastValues.INFO);
+              }
+              else {
+                //alert(response.message);
+                this.fnShowToast("Validation Failed.", "The Organization DID was not valid.", Constants.ToastValues.WARNING);
+                console.log(response.message);
+              }
+            })
+            .catch(error => {
+              console.error(error.response);
+              this.fnShowToast("Unexpected error.", "Error when validating Organization DID.", Constants.ToastValues.DANGER);
+            });
+        } catch (error) {
+          console.error(error);
+          this.fnShowToast("Unexpected error.", "Error when validating Organization DID.", Constants.ToastValues.DANGER);
+        }
+      },
+      async fnLoadCustomProperties() {
+        this.entityProperties = [];
+        // Load custom properties for entity.
+        this.$axios.doGet(this.$apiBase + '/configuration/entity/companies')
+          .then(response => {
+            console.log(response);
+
+            if (response && arrayHasValue(response.additionalProperties)) {
+
+              this.entityProperties = response.additionalProperties;
+
+              this.form.properties = this.form.properties || {};
+              
+              this.entityProperties.forEach((property, index) => {
+                this.entityProperties[index]["value"] = this.form.properties[property.name] ?? "";
+              });
+            }
+          })
+          .catch(error => {
+            this.fnShowToast("Unexpected error.", "Error when getting 'company' configuration.", Constants.ToastValues.DANGER);
+            console.error(error.response);
+          });
+      },
+      fnToggleRequestsHistory() {
+        this.expandDetails = !this.expandDetails;
+      },
+      fnFormatDate(timestamp) {
+        return formatDateToLocale(timestamp);
+      },
+      fnDataspaceName(id) {
+        return this.connections.find((dataspace) => dataspace.id === id)?.name || "";
+      },
+      fnHasValue(value) {
+        return stringHasValue(value);
+      },
+      fnShowToast(title, message, severity) {
+        // Show the toast
+        this.toast.title = title;
+        this.toast.message = message;
+        this.toast.severity = severity;
+        this.toast.show = true;
+      },
+      fnCloseToast() {
+        this.toast.show = false;
+        this.toast.title = "";
+        this.toast.message = "";
+        this.toast.severity = "";
+      },
+      fnBack() {
+        this.$router.push({ name: "dataspaces" });
+      },
+      getValidationMethodLabel(method) {
+        const methods = {
+          'dataspace_authority': 'Validated by dataspace authority',
+          'daps': 'Dynamic Attribute Provisioning Service',
+          'did': 'DID',
+          'keycloak': 'Keycloak'
+        };
+        return methods[method] || 'Select Dataspace Membership Method';
+      },
+
+      saveValidationMethod() {
+        if (this.form.validationMethod) {
+          this.showValidationModal = false;
+          this.v$.form.validationMethod.$touch();
+        }
+      },
+    }
+  }
+</script>
+
+<style scoped>
+  .toggle-icon {
+    float: right;
+    font-size: 1.5rem;
+    color: var(--primary-color);
+  }
+  .section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.8rem 1.2rem;
+    cursor: pointer;
+    background: #f0f0f0;
+  }
+  .section-header:hover {
+    filter: brightness(97%);
+    border-radius: 12px;
+  }
+
+  .section-state {
+    padding: 0.3rem 0.8rem;
+    font-size: 0.8rem;
+  }
+
+  .form-container {
+    max-width: 800px;
+    /*margin: 2rem auto;*/
+    margin: 0 auto;
+    padding: 2rem;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  }
+
+  .form-title {
+    color: var(--primary-color);
+    margin-bottom: 2rem;
+    text-align: center;
+    font-size: 2rem;
+  }
+
+  .form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+  }
+
+  .form-group {
+    margin-bottom: 1rem;
+  }
+
+  .form-label {
+    display: block;
+    margin-bottom: 0.5rem;
+    color: var(--accent-color);
+    font-weight: 500;
+  }
+
+  .form-input {
+    width: 100%;
+    padding: 0.8rem;
+    border: 2px solid #e0e0e0;
+    border-radius: 6px;
+    font-size: 1rem;
+    transition: border-color 0.3s ease;
+  }
+
+    .form-input:focus {
+      outline: none;
+      border-color: var(--secondary-color);
+      box-shadow: 0 0 0 3px rgba(66, 185, 131, 0.1);
+    }
+
+  .submit-btn {
+    width: 40%;
+    padding: 1rem;
+    margin: 1rem;
+    background: var(--secondary-color);
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.2s ease, background 0.3s ease;
+  }
+
+  .submit-btn:hover {
+    background: #3aa876;
+    transform: translateY(-1px);
+  }
+
+  .section-section {
+    background: #f0f0f0;
+    padding: 1.5rem;
+    border-radius: 8px;
+    margin-bottom: 2rem;
+  }
+
+  /*.section-title-first {
+  color: var(--primary-color);
+  text-align: center;
+  margin-bottom: 1rem;
+  font-size: 2rem;
+}*/
+
+  .section-title {
+    margin-bottom: 0;
+    margin-top: 0;
+  }
+
+  /*.empty-state {
+    text-align: center;
+    padding: 3rem;
+    background: white;
+    border-radius: 8px;
+    color: #666;
+  }*/
+
+  @media (max-width: 768px) {
+    .section-container {
+      padding: 1rem;
+    }
+
+    .section-details {
+      grid-template-columns: 1fr;
+    }
+  
+    .form-grid {
+      grid-template-columns: 1fr;
+    }
+
+    .form-container {
+      margin: 1rem;
+      padding: 1.5rem;
+    }
+  }
+
+</style>

@@ -1,0 +1,360 @@
+[{
+  "_id": {
+    "$oid": "6836e47e16289788ac66f7cb"
+  },
+  "organizationId": "682b271efd6a16b546c0440d",
+  "requestedBy": "demo2",
+  "dataspaceId": "682cb65ffa344d72f3989578",
+  "createdAt": {
+    "$date": "2025-05-28T10:25:02.840Z"
+  },
+  "updatedAt": {
+    "$date": "2025-06-18T15:08:55.557Z"
+  },
+  "createdBy": "demo2",
+  "updatedBy": "crownest",
+  "requestedDate": {
+    "$date": "2025-05-28T10:25:02.840Z"
+  },
+  "status": "REJECTED",
+  "responseBy": "crownest",
+  "responseDate": {
+    "$date": "2025-06-18T15:08:55.557Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "684ae448266a3eaef3cfca40"
+  },
+  "organizationId": "680e87d2cb5bb4fa53986ea7",
+  "requestedBy": "demo",
+  "dataspaceId": "682cae99fa344d72f398956d",
+  "createdAt": {
+    "$date": "2025-06-12T14:29:28.863Z"
+  },
+  "updatedAt": {
+    "$date": "2025-06-13T13:39:41.184Z"
+  },
+  "createdBy": "demo",
+  "updatedBy": "thesaly",
+  "requestedDate": {
+    "$date": "2025-06-12T14:29:28.863Z"
+  },
+  "status": "ACCEPTED",
+  "responseBy": "thesaly",
+  "responseDate": {
+    "$date": "2025-06-13T13:39:41.184Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "685bf5c7153440520130855b"
+  },
+  "organizationId": "685bf5c71534405201308559",
+  "requestedBy": "xavier",
+  "dataspaceId": "685bf3cb1534405201308538",
+  "createdAt": {
+    "$date": "2025-06-25T13:12:39.914Z"
+  },
+  "updatedAt": {
+    "$date": "2025-06-25T13:13:10.502Z"
+  },
+  "createdBy": "xavier",
+  "updatedBy": "alan",
+  "requestedDate": {
+    "$date": "2025-06-25T13:12:39.914Z"
+  },
+  "status": "ACCEPTED",
+  "responseBy": "alan",
+  "responseDate": {
+    "$date": "2025-06-25T13:13:10.502Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "685d08ca5cd2dc6eeac5fb3b"
+  },
+  "organizationId": "685d08ca5cd2dc6eeac5fb39",
+  "requestedBy": "xavier2",
+  "dataspaceId": "685bf87a1534405201308594",
+  "createdAt": {
+    "$date": "2025-06-26T08:46:02.859Z"
+  },
+  "updatedAt": {
+    "$date": "2025-06-26T08:46:53.262Z"
+  },
+  "createdBy": "xavier2",
+  "updatedBy": "brian1",
+  "requestedDate": {
+    "$date": "2025-06-26T08:46:02.859Z"
+  },
+  "status": "ACCEPTED",
+  "responseBy": "brian1",
+  "responseDate": {
+    "$date": "2025-06-26T08:46:53.262Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "685d322f5cd2dc6eeac5fc52"
+  },
+  "organizationId": "685d322e5cd2dc6eeac5fc50",
+  "requestedBy": "yvette2",
+  "dataspaceId": "685d303c5cd2dc6eeac5fc0c",
+  "createdAt": {
+    "$date": "2025-06-26T11:42:39.016Z"
+  },
+  "updatedAt": {
+    "$date": "2025-06-26T11:42:43.639Z"
+  },
+  "createdBy": "yvette2",
+  "updatedBy": "brian2",
+  "requestedDate": {
+    "$date": "2025-06-26T11:42:39.016Z"
+  },
+  "status": "ACCEPTED",
+  "responseBy": "brian2",
+  "responseDate": {
+    "$date": "2025-06-26T11:42:43.639Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "685d48ce5cd2dc6eeac5fca4"
+  },
+  "organizationId": "682b271efd6a16b546c0440d",
+  "requestedBy": "demo2",
+  "dataspaceId": "685d303c5cd2dc6eeac5fc0c",
+  "createdAt": {
+    "$date": "2025-06-26T13:19:10.334Z"
+  },
+  "updatedAt": {
+    "$date": "2025-06-26T13:19:42.476Z"
+  },
+  "createdBy": "demo2",
+  "updatedBy": "brian2",
+  "requestedDate": {
+    "$date": "2025-06-26T13:19:10.334Z"
+  },
+  "status": "ACCEPTED",
+  "responseBy": "brian2",
+  "responseDate": {
+    "$date": "2025-06-26T13:19:42.476Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6863c6ff42f1731caa0d7c05"
+  },
+  "organizationId": "6863c6ff42f1731caa0d7c03",
+  "requestedBy": "yvette3",
+  "dataspaceId": "6863c4f542f1731caa0d7bad",
+  "createdAt": {
+    "$date": "2025-07-01T11:31:11.569Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-01T11:31:20.508Z"
+  },
+  "createdBy": "yvette3",
+  "updatedBy": "brian5",
+  "requestedDate": {
+    "$date": "2025-07-01T11:31:11.569Z"
+  },
+  "status": "ACCEPTED",
+  "responseBy": "brian5",
+  "responseDate": {
+    "$date": "2025-07-01T11:31:20.508Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "686ba48a42f1731caa0d7e05"
+  },
+  "organizationId": "686ba48a42f1731caa0d7e03",
+  "requestedBy": "yvette6",
+  "dataspaceId": "686ba1fd42f1731caa0d7d77",
+  "createdAt": {
+    "$date": "2025-07-07T10:42:18.698Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-07T10:42:26.635Z"
+  },
+  "createdBy": "yvette6",
+  "updatedBy": "brian6",
+  "requestedDate": {
+    "$date": "2025-07-07T10:42:18.698Z"
+  },
+  "status": "ACCEPTED",
+  "responseBy": "brian6",
+  "responseDate": {
+    "$date": "2025-07-07T10:42:26.635Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "687520e54fa6ac7b0502b678"
+  },
+  "organizationId": "687520e54fa6ac7b0502b676",
+  "requestedBy": "yvette8",
+  "dataspaceId": "68751f284fa6ac7b0502b649",
+  "createdAt": {
+    "$date": "2025-07-14T15:23:17.813Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-14T15:23:33.408Z"
+  },
+  "createdBy": "yvette8",
+  "updatedBy": "brian8",
+  "requestedDate": {
+    "$date": "2025-07-14T15:23:17.813Z"
+  },
+  "status": "ACCEPTED",
+  "responseBy": "brian8",
+  "responseDate": {
+    "$date": "2025-07-14T15:23:33.408Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68763cb64fa6ac7b0502b7ad"
+  },
+  "organizationId": "68763cb64fa6ac7b0502b7ab",
+  "requestedBy": "yvette",
+  "dataspaceId": "68763a124fa6ac7b0502b742",
+  "createdAt": {
+    "$date": "2025-07-15T11:34:14.531Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-15T11:34:26.824Z"
+  },
+  "createdBy": "yvette",
+  "updatedBy": "brian",
+  "requestedDate": {
+    "$date": "2025-07-15T11:34:14.531Z"
+  },
+  "status": "ACCEPTED",
+  "responseBy": "brian",
+  "responseDate": {
+    "$date": "2025-07-15T11:34:26.824Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "689fe5163d3e492a2be00f4b"
+  },
+  "organizationId": "685bf3cb153440520130853a",
+  "requestedBy": "alan",
+  "dataspaceId": "682cae99fa344d72f398956d",
+  "responseBy": "keycloak-authentication",
+  "createdAt": {
+    "$date": "2025-08-16T01:55:34.046Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-16T01:55:34.046Z"
+  },
+  "requestedDate": {
+    "$date": "2025-08-16T01:55:34.046Z"
+  },
+  "responseDate": {
+    "$date": "2025-08-16T01:55:34.046Z"
+  },
+  "createdBy": "keycloak-authentication",
+  "updatedBy": "keycloak-authentication",
+  "status": "ACCEPTED"
+},
+{
+  "_id": {
+    "$oid": "68af146c14b7af314cb38424"
+  },
+  "organizationId": "68a4f12d217018b1142a7643",
+  "requestedBy": "kronos",
+  "dataspaceId": "682cb65ffa344d72f3989578",
+  "createdAt": {
+    "$date": "2025-08-27T14:21:32.296Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-27T14:21:58.375Z"
+  },
+  "createdBy": "kronos",
+  "updatedBy": "crownest",
+  "requestedDate": {
+    "$date": "2025-08-27T14:21:32.296Z"
+  },
+  "status": "ACCEPTED",
+  "responseBy": "crownest",
+  "responseDate": {
+    "$date": "2025-08-27T14:21:58.375Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68b05365814501293288fbe9"
+  },
+  "organizationId": "68b05355814501293288fbe6",
+  "requestedBy": "dsc1",
+  "dataspaceId": "682cae99fa344d72f398956d",
+  "responseBy": "keycloak-authentication",
+  "createdAt": {
+    "$date": "2025-08-28T13:02:29.252Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-28T13:02:29.252Z"
+  },
+  "requestedDate": {
+    "$date": "2025-08-28T13:02:29.252Z"
+  },
+  "responseDate": {
+    "$date": "2025-08-28T13:02:29.252Z"
+  },
+  "createdBy": "keycloak-authentication",
+  "updatedBy": "keycloak-authentication",
+  "status": "ACCEPTED"
+},
+{
+  "_id": {
+    "$oid": "68b0bf9072a56cf5055268d3"
+  },
+  "organizationId": "68a3864782205f70c60cc235",
+  "requestedBy": "dsd1",
+  "dataspaceId": "682cae99fa344d72f398956d",
+  "responseBy": "keycloak-authentication",
+  "createdAt": {
+    "$date": "2025-08-28T20:44:00.360Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-28T20:44:00.360Z"
+  },
+  "requestedDate": {
+    "$date": "2025-08-28T20:44:00.360Z"
+  },
+  "responseDate": {
+    "$date": "2025-08-28T20:44:00.360Z"
+  },
+  "createdBy": "keycloak-authentication",
+  "updatedBy": "keycloak-authentication",
+  "status": "ACCEPTED"
+},
+{
+  "_id": {
+    "$oid": "68b5b728814501293288fc8a"
+  },
+  "organizationId": "68b1ea7ff735e869229a3cde",
+  "requestedBy": "dsf1",
+  "dataspaceId": "682cae99fa344d72f398956d",
+  "responseBy": "keycloak-authentication",
+  "createdAt": {
+    "$date": "2025-09-01T15:09:28.096Z"
+  },
+  "updatedAt": {
+    "$date": "2025-09-01T15:09:28.096Z"
+  },
+  "requestedDate": {
+    "$date": "2025-09-01T15:09:28.096Z"
+  },
+  "responseDate": {
+    "$date": "2025-09-01T15:09:28.096Z"
+  },
+  "createdBy": "keycloak-authentication",
+  "updatedBy": "keycloak-authentication",
+  "status": "ACCEPTED"
+}]

@@ -1,0 +1,64 @@
+services:
+
+  ds2-identity-hub:
+    container_name: ds2-identity-hub
+    image: identity-hub:latest
+    ports:
+      - "7080:7080"
+      - "7081:7081"
+      - "7082:7082"
+      - "7083:7083"
+      - "7084:7084"
+      - "7085:7085"
+      - "7087:7087"
+    environment:
+      - EDC_HOSTNAME=localhost
+      - WEB_HTTP_PORT=7080
+      - WEB_HTTP_PATH=/api
+      - WEB_HTTP_IDENTITY_PORT=7081
+      - WEB_HTTP_IDENTITY_PATH=/api/identity
+      - WEB_HTTP_IDENTITY_AUTH_KEY=password
+      - WEB_HTTP_PRESENTATION_PORT=7082
+      - WEB_HTTP_PRESENTATION_PATH=/api/presentation
+      - WEB_HTTP_DID_PORT=7083
+      - WEB_HTTP_DID_PATH=/
+      - WEB_HTTP_STS_PORT=7084
+      - WEB_HTTP_STS_PATH=/api/sts
+      - WEB_HTTP_VERSION_PORT=7085
+      - WEB_HTTP_VERSION_PATH=/api/version
+      # - WEB_HTTP_STORAGE_PORT=7087
+      # - WEB_HTTP_STORAGE_PATH="/api/storage"
+      # - JAVA_TOOL_OPTIONS="-agentlib:jdwp=transport=dt_socket,server=y,suspend=n,address=1044"
+      - EDC_IH_IAM_ID=did:web:localhost%3A7083:superuser
+      - EDC_IAM_DID_WEB_USE_HTTPS=false
+      - EDC_IAM_STS_PRIVATEKEY_ALIAS=key-1
+      - EDC_IAM_STS_PUBLICKEY_ID=key-1
+      - EDC_IAM_ACCESSTOKEN_JTI_VALIDATION=true
+      - EDC_IH_IAM_PUBLICKEY_ALIAS=ds2-identityhub-publickey
+      - EDC_IH_API_SUPERUSER_KEY=c3VwZXItdXNlcg==.c3VwZXItc2VjcmV0LWtleQo=
+      - EDC_DS2_CREDENTIALS_PATH=/etc/credentials/
+      #- EDC_VAULT_HASHICORP_URL="http://vault:8200"
+      #- EDC_VAULT_HASHICORP_API_HEALTH_CHECK_PATH="/v1/sys/health"
+      #- EDC_VAULT_HASHICORP_API_SECRET_PATH="/v1/secret"
+      #- EDC_VAULT_HASHICORP_TOKEN="root"
+      - EDC_DATASOURCE_DEFAULT_URL=jdbc:postgresql://postgres:5432/ds2
+      - EDC_DATASOURCE_DEFAULT_USER=ds2
+      - EDC_DATASOURCE_DEFAULT_PASSWORD=ds2
+      - EDC_SQL_SCHEMA_AUTOCREATE=true
+    #volumes:
+    #  - ./deployment/assets/credentials/k8s/ds2/:/etc/credentials
+    #depends_on:
+    #  - postgres
+    #  #- vault
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    logging:
+      options:
+        max-size: "10m"
+        max-file: "3"
+
+networks:
+  default:
+    external: true
+    name: identity-nw
+

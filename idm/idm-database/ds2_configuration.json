@@ -1,0 +1,51 @@
+[{
+  "_id": {
+    "$oid": "67ec34ec33f9ca737c421a2d"
+  },
+  "additionalProperties": [],
+  "entity": "companies"
+},
+{
+  "_id": {
+    "$oid": "67d4bc75ee7f662bfb41e7c0"
+  },
+  "additionalProperties": [
+    {
+      "htmlControl": "textarea",
+      "text": "Description",
+      "name": "description",
+      "orderIndex": 15
+    },
+    {
+      "htmlControl": "input-text",
+      "text": "Website",
+      "name": "website",
+      "orderIndex": 10
+    },
+    {
+      "htmlControl": "select",
+      "text": "Industrial Sector",
+      "name": "industrialSector",
+      "orderIndex": 5,
+      "arrayProperty": "items",
+      "itemText": "text",
+      "itemValue": "value",
+      "url": "/catalogs/get/type/INDUSTRY"
+    },
+    {
+      "htmlControl": "tag-control",
+      "text": "Tags",
+      "name": "tagList",
+      "orderIndex": 20,
+      "suggestionData": {
+        "input": true,
+        "limit": 10,
+        "async": true,
+        "urlGet": "/tags/list/DATASPACE",
+        "arrayProperty": null,
+        "urlUpdate": "/tags/update/DATASPACE"
+      }
+    }
+  ],
+  "entity": "dataspaces"
+}]

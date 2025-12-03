@@ -1,0 +1,27 @@
+apiVersion: helm.toolkit.fluxcd.io/v2
+kind: HelmRelease
+metadata:
+  name: {{ .Release.Name }}-idmminio
+  namespace: {{ .Release.Namespace }}
+spec:
+  interval: 10m
+  chart:
+    spec:
+      chart: ./charts/ds2modulebase
+      version: '1.0.0'
+      sourceRef:
+        kind: GitRepository
+        name: ds2charts
+        namespace: ds2
+      interval: 10m
+  values:
+    app:
+      name: idmminio
+      port: 9000
+      env: true
+    image:
+      name: idm-minio
+      tag: "0.0.7"
+    service:
+      port: 9000
+    {{- toYaml .Values.idmminio | nindent 4 }}

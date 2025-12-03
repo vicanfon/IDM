@@ -1,0 +1,20 @@
+idmbackend:
+  config:
+    MONGO_SERVER: "idmmongo"
+    MONGO_PORT: 27017
+    MONGO_DATABASE: "ds2Db"
+    MINIO_ROOT_USER: "miniousername"
+    MINIO_ROOT_PASSWORD: "miniopassword"
+    MINIO_SERVER: "idmminio:9000"
+    ISSUER_DID: "did:web:dataspace-issuer"
+    LOCAL_DID: "did:web:consumer-identityhub%3A7083"
+    MEMBERSHIP_TYPE: "FullMember"
+    API_KEY: "c3VwZXItdXNlcg==.c3VwZXItc2VjcmV0LWtleQo="
+    IDENTITY_HOST: "http://identityhub/"
+    IDENTITY_API: "api/identity/v1alpha"
+    
+idmminio:
+  config:
+    MINIO_ROOT_USER: "miniousername"
+    MINIO_ROOT_PASSWORD: "miniopassword"
+    MINIO_SERVER: "idmminio:9000"

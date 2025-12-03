@@ -1,0 +1,27 @@
+apiVersion: helm.toolkit.fluxcd.io/v2
+kind: HelmRelease
+metadata:
+  name: {{ .Release.Name }}-idmbackend
+  namespace: {{ .Release.Namespace }}
+spec:
+  interval: 10m
+  chart:
+    spec:
+      chart: ./charts/ds2modulebase
+      version: '1.0.0'
+      sourceRef:
+        kind: GitRepository
+        name: ds2charts
+        namespace: ds2
+      interval: 10m
+  values:
+    app:
+      name: idmbackend
+      port: 80
+      env: true
+    image:
+      name: idm-rest
+      tag: "0.0.7"
+    service:
+      port: 48087
+    {{- toYaml .Values.idmbackend | nindent 4 }}

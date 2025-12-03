@@ -1,0 +1,585 @@
+/*{ "username": "RegExp(\"^ds\")" }*/
+[{
+  "_id": {
+    "$oid": "680e7c2161e77e1fec3b415b"
+  },
+  "username": "demo",
+  "password": "demo",
+  "dataspaceId": null,
+  "email": "barbara.garcia@demo.org",
+  "firstName": "Barbara",
+  "lastName": "Garcia",
+  "organizationName": "",
+  "authority": false,
+  "organizationId": "680e87d2cb5bb4fa53986ea7"
+},
+{
+  "_id": {
+    "$oid": "680e839b61e77e1fec3b4196"
+  },
+  "username": "demo2",
+  "password": "demo2",
+  "dataspaceId": null,
+  "email": "david.jones@demosecond.com",
+  "firstName": "David",
+  "lastName": "Jones",
+  "organizationName": "",
+  "authority": false,
+  "organizationId": "682b271efd6a16b546c0440d"
+},
+{
+  "_id": {
+    "$oid": "680fb9f98fe3182ac70a79ee"
+  },
+  "username": "victor.ice",
+  "password": "victor.ice",
+  "dataspaceId": null,
+  "email": "victor@ice.spain.com",
+  "firstName": "Victor",
+  "lastName": "Anaya",
+  "organizationName": "",
+  "authority": false,
+  "organizationId": null
+},
+{
+  "_id": {
+    "$oid": "682cae12fa344d72f398956a"
+  },
+  "username": "thesaly",
+  "password": "thesaly",
+  "dataspaceId": "682cae99fa344d72f398956d",
+  "email": "thesaly.johnson@thesaly.university.com",
+  "firstName": "Thesaly",
+  "lastName": "Johnson",
+  "organizationName": "",
+  "authority": true,
+  "organizationId": "6852dd9643157d47be9727d7"
+},
+{
+  "_id": {
+    "$oid": "682cb448fa344d72f3989575"
+  },
+  "username": "crownest",
+  "password": "crownest",
+  "dataspaceId": "682cb65ffa344d72f3989578",
+  "email": "crownest.brown@crownest.com",
+  "firstName": "Crownest",
+  "lastName": "Brown",
+  "organizationName": "",
+  "authority": true,
+  "organizationId": "6852daa143157d47be97279f"
+},
+{
+  "_id": {
+    "$oid": "682cbc96fa344d72f398957e"
+  },
+  "username": "kronos",
+  "password": "kronos",
+  "dataspaceId": null,
+  "email": "kronos.anderson@kronos.com",
+  "firstName": "Kronos",
+  "lastName": "Anderson",
+  "organizationName": "",
+  "authority": false,
+  "organizationId": "68a4f12d217018b1142a7643"
+},
+{
+  "_id": {
+    "$oid": "682cbf9afa344d72f398958d"
+  },
+  "username": "itc_cluster",
+  "password": "itc_cluster",
+  "dataspaceId": "682cbfe3fa344d72f3989594",
+  "email": "david.jones@itc-cluster.com",
+  "firstName": "David",
+  "lastName": "Jones",
+  "organizationName": "",
+  "authority": true,
+  "organizationId": "6852e1b143157d47be9727f5"
+},
+{
+  "_id": {
+    "$oid": "682e7b58fa344d72f39895f6"
+  },
+  "username": "zero.lee",
+  "password": "zero.lee",
+  "dataspaceId": null,
+  "email": "zero.lee@zeronet.company.com",
+  "firstName": "Zero",
+  "lastName": "Lee",
+  "organizationName": "",
+  "authority": false,
+  "organizationId": null
+},
+{
+  "_id": {
+    "$oid": "6836e4c416289788ac66f7d9"
+  },
+  "username": "murska.taylor",
+  "password": "murska.taylor",
+  "dataspaceId": "684ae369266a3eaef3cfca25",
+  "email": "murska.taylor@murska.company.com",
+  "firstName": "Murska",
+  "lastName": "Taylor ",
+  "organizationName": "",
+  "authority": true,
+  "organizationId": "684ae369266a3eaef3cfca27"
+},
+{
+  "_id": {
+    "$oid": "6836e54316289788ac66f7e8"
+  },
+  "username": "napoca.moore",
+  "password": "napoca.moore",
+  "dataspaceId": null,
+  "email": "napoca.moore@clujnapoca.company.com",
+  "firstName": "Napoca",
+  "lastName": "Moore",
+  "organizationName": "",
+  "authority": false,
+  "organizationId": null
+},
+{
+  "_id": {
+    "$oid": "68417b6f2e2f70be20650a9f"
+  },
+  "username": "panos",
+  "password": "panos",
+  "dataspaceId": null,
+  "email": "pmelas@soton.ac.uk",
+  "firstName": "Panos",
+  "lastName": "Melas",
+  "organizationName": "",
+  "authority": false,
+  "organizationId": null
+},
+{
+  "_id": {
+    "$oid": "6841b07f2e2f70be20650aef"
+  },
+  "username": "samuelsalami",
+  "password": "samuelsalami",
+  "dataspaceId": null,
+  "email": "samuelsalami100@gmail.com",
+  "firstName": "Samuel",
+  "lastName": "Salami",
+  "organizationName": "",
+  "authority": false,
+  "organizationId": null
+},
+{
+  "_id": {
+    "$oid": "684c4196266a3eaef3cfcaac"
+  },
+  "username": "atc_test_user",
+  "password": "atc_test_user",
+  "dataspaceId": "68652b0742f1731caa0d7c86",
+  "email": "a.mpantis@atc.gr",
+  "firstName": "Antonis",
+  "lastName": "Mpantis",
+  "organizationName": "",
+  "authority": true,
+  "organizationId": "68652b0742f1731caa0d7c88"
+},
+{
+  "_id": {
+    "$oid": "6852d4b0be67ff1130ad0d7c"
+  },
+  "username": "boris.gomiunik",
+  "password": "boris.gomiunik",
+  "dataspaceId": null,
+  "email": "victor.anaya@informationcatalyst.com",
+  "firstName": "Boris",
+  "lastName": "Gomiunik ",
+  "organizationName": "",
+  "authority": false,
+  "organizationId": null
+},
+{
+  "_id": {
+    "$oid": "685bed1015344052013084f9"
+  },
+  "username": "alan",
+  "password": "alan",
+  "dataspaceId": "685bf3cb1534405201308538",
+  "email": "alan@dsaops1.com",
+  "firstName": "Alan",
+  "lastName": "DSAOps",
+  "organizationName": "",
+  "authority": true,
+  "organizationId": "685bf3cb153440520130853a"
+},
+{
+  "_id": {
+    "$oid": "685bf5b91534405201308553"
+  },
+  "username": "xavier",
+  "password": "xavier",
+  "dataspaceId": null,
+  "email": "xavier@xfarms.com",
+  "firstName": "Xavier",
+  "lastName": "Farms",
+  "organizationName": "",
+  "authority": false,
+  "organizationId": "685bf5c71534405201308559"
+},
+{
+  "_id": {
+    "$oid": "685bf857153440520130858a"
+  },
+  "username": "brian1",
+  "password": "brian1",
+  "dataspaceId": "685bf87a1534405201308594",
+  "email": "brian@dsbops1.com",
+  "firstName": "brian",
+  "lastName": "dsb",
+  "organizationName": "",
+  "authority": true,
+  "organizationId": "685bf87a1534405201308596"
+},
+{
+  "_id": {
+    "$oid": "685bfa4315344052013085b8"
+  },
+  "username": "ybeer1",
+  "password": "ybeer1",
+  "dataspaceId": null,
+  "email": "yvette1@ybeer1.com",
+  "firstName": "Yvette1",
+  "lastName": "ybeer1",
+  "organizationName": "",
+  "authority": false,
+  "organizationId": null
+},
+{
+  "_id": {
+    "$oid": "685d08305cd2dc6eeac5fb31"
+  },
+  "username": "xavier2",
+  "password": "xavier2",
+  "dataspaceId": null,
+  "email": "xavier2@xfarms2.com",
+  "firstName": "Xavier2",
+  "lastName": "Xfarms2",
+  "organizationName": "",
+  "authority": false,
+  "organizationId": "685d08ca5cd2dc6eeac5fb39"
+},
+{
+  "_id": {
+    "$oid": "685d2f2f5cd2dc6eeac5fbd8"
+  },
+  "username": "brian2",
+  "password": "brian2",
+  "dataspaceId": "685d303c5cd2dc6eeac5fc0c",
+  "email": "brian2@dsb2op.com",
+  "firstName": "Brian",
+  "lastName": "DSB",
+  "organizationName": "",
+  "authority": true,
+  "organizationId": "685d303c5cd2dc6eeac5fc0e"
+},
+{
+  "_id": {
+    "$oid": "685d31fd5cd2dc6eeac5fc4a"
+  },
+  "username": "yvette2",
+  "password": "yvette2",
+  "dataspaceId": null,
+  "email": "yvette2@ybeer2.com",
+  "firstName": "Yvette2",
+  "lastName": "Ybeer2",
+  "organizationName": "",
+  "authority": false,
+  "organizationId": "685d322e5cd2dc6eeac5fc50"
+},
+{
+  "_id": {
+    "$oid": "6863c6d142f1731caa0d7bfd"
+  },
+  "username": "yvette3",
+  "password": "yvette3",
+  "dataspaceId": null,
+  "email": "yvette3@ybeer3.com",
+  "firstName": "Yvette3",
+  "lastName": "Ybeer3",
+  "organizationName": "",
+  "authority": false,
+  "organizationId": "6863c6ff42f1731caa0d7c03"
+},
+{
+  "_id": {
+    "$oid": "6863f40542f1731caa0d7c4d"
+  },
+  "username": "dsa1",
+  "password": "dsa1",
+  "dataspaceId": "686eb87e93fbe5388cb95ad3",
+  "email": "john.doh@dsa.com",
+  "firstName": "John",
+  "lastName": "Doh",
+  "organizationName": "",
+  "authority": true,
+  "organizationId": "686eb87e93fbe5388cb95ad5"
+},
+{
+  "_id": {
+    "$oid": "686b76a442f1731caa0d7d2a"
+  },
+  "username": "yvettetest1",
+  "password": "yvettetest1",
+  "dataspaceId": null,
+  "email": "yvettetest1@ybeertest1.com",
+  "firstName": "yvettetest1",
+  "lastName": "yvettetest1",
+  "organizationName": "",
+  "authority": false,
+  "organizationId": null
+},
+{
+  "_id": {
+    "$oid": "686ba13642f1731caa0d7d65"
+  },
+  "username": "brian6",
+  "password": "brian6",
+  "dataspaceId": "686ba1fd42f1731caa0d7d77",
+  "email": "brian6@dsb.com",
+  "firstName": "brian",
+  "lastName": "surna",
+  "organizationName": "",
+  "authority": true,
+  "organizationId": "686ba1fd42f1731caa0d7d79"
+},
+{
+  "_id": {
+    "$oid": "686ba43c42f1731caa0d7dfa"
+  },
+  "username": "yvette6",
+  "password": "yvette6",
+  "dataspaceId": null,
+  "email": "yvette6@ybeer6.com",
+  "firstName": "yvette6",
+  "lastName": "yvette6",
+  "organizationName": "",
+  "authority": false,
+  "organizationId": "686ba48a42f1731caa0d7e03"
+},
+{
+  "_id": {
+    "$oid": "686fed0893fbe5388cb95be0"
+  },
+  "username": "dsc1",
+  "password": "dsc1",
+  "dataspaceId": null,
+  "email": "liam.johnson@dsc.com",
+  "firstName": "Liam",
+  "lastName": "Johnson",
+  "organizationName": "",
+  "authority": false,
+  "organizationId": "68b05355814501293288fbe6"
+},
+{
+  "_id": {
+    "$oid": "68751e684fa6ac7b0502b63b"
+  },
+  "username": "brian8",
+  "password": "brian8",
+  "dataspaceId": "68751f284fa6ac7b0502b649",
+  "email": "brian8@mail.com",
+  "firstName": "b",
+  "lastName": "b",
+  "organizationName": "",
+  "authority": true,
+  "organizationId": "68751f284fa6ac7b0502b64b"
+},
+{
+  "_id": {
+    "$oid": "687520964fa6ac7b0502b66e"
+  },
+  "username": "yvette8",
+  "password": "yvette8",
+  "dataspaceId": null,
+  "email": "yvette8@ybeer8.com",
+  "firstName": "yvette8",
+  "lastName": "yvette8",
+  "organizationName": "",
+  "authority": false,
+  "organizationId": "687520e54fa6ac7b0502b676"
+},
+{
+  "_id": {
+    "$oid": "68762a294fa6ac7b0502b6e8"
+  },
+  "username": "brian9",
+  "password": "brian9",
+  "dataspaceId": null,
+  "email": "brian9@mail.com",
+  "firstName": "b",
+  "lastName": "b",
+  "organizationName": "",
+  "authority": false,
+  "organizationId": null
+},
+{
+  "_id": {
+    "$oid": "68762aff4fa6ac7b0502b708"
+  },
+  "username": "yvette9",
+  "password": "yvette9",
+  "dataspaceId": null,
+  "email": "yvette9@ybeer9.com",
+  "firstName": "yvette9",
+  "lastName": "yvette9",
+  "organizationName": "",
+  "authority": false,
+  "organizationId": null
+},
+{
+  "_id": {
+    "$oid": "687638e94fa6ac7b0502b734"
+  },
+  "username": "brian",
+  "password": "brian",
+  "dataspaceId": "68763a124fa6ac7b0502b742",
+  "email": "brian@dsb.com",
+  "firstName": "b",
+  "lastName": "b",
+  "organizationName": "",
+  "authority": true,
+  "organizationId": "68763a124fa6ac7b0502b744"
+},
+{
+  "_id": {
+    "$oid": "68763c5d4fa6ac7b0502b796"
+  },
+  "username": "yvette",
+  "password": "yvette",
+  "dataspaceId": null,
+  "email": "yvette@ybeer.com",
+  "firstName": "yvette",
+  "lastName": "yvette",
+  "organizationName": "",
+  "authority": false,
+  "organizationId": "68763cb64fa6ac7b0502b7ab"
+},
+{
+  "_id": {
+    "$oid": "6882132815a7ed8da93099ee"
+  },
+  "username": "xavier11",
+  "password": "xavier11",
+  "dataspaceId": null,
+  "email": "xavier11@thewheatcompany.com",
+  "firstName": "x",
+  "lastName": "e",
+  "organizationName": "",
+  "authority": false,
+  "organizationId": null
+},
+{
+  "_id": {
+    "$oid": "6884008f731f9411ea470dde"
+  },
+  "username": "dsb1",
+  "password": "dsb1",
+  "dataspaceId": null,
+  "email": "mateo.martinez@dsb.com",
+  "firstName": "Mateo",
+  "lastName": "Martinez",
+  "organizationName": "",
+  "authority": false,
+  "organizationId": "689fed073d3e492a2be00fae"
+},
+{
+  "_id": {
+    "$oid": "68941fea76d5968a0db51d56"
+  },
+  "username": "test",
+  "password": "test",
+  "dataspaceId": null,
+  "email": "test@mail.com",
+  "firstName": "Hello123",
+  "lastName": "test321",
+  "organizationName": "",
+  "authority": false,
+  "organizationId": null
+},
+{
+  "_id": {
+    "$oid": "68a3852782205f70c60cc229"
+  },
+  "username": "dsd1",
+  "password": "dsd1",
+  "dataspaceId": null,
+  "email": "olivia.smith@dsd.com",
+  "firstName": "Olivia",
+  "lastName": "Smith",
+  "organizationName": "",
+  "authority": false,
+  "organizationId": "68a3864782205f70c60cc235"
+},
+{
+  "_id": {
+    "$oid": "68a727bb14b7af314cb38398"
+  },
+  "username": "samueladmin",
+  "password": "samueladmin",
+  "dataspaceId": null,
+  "email": "yandrak2@gmail.com",
+  "firstName": "Samuel",
+  "lastName": "Salami",
+  "organizationName": "",
+  "authority": false,
+  "organizationId": null
+},
+{
+  "_id": {
+    "$oid": "68af76312619fd4f2344ef2d"
+  },
+  "username": [
+    "preferred_username"
+  ],
+  "password": [
+    "preferred_username"
+  ],
+  "dataspaceId": null,
+  "email": [
+    "email"
+  ],
+  "firstName": [
+    "given_name"
+  ],
+  "lastName": [
+    "family_name"
+  ],
+  "organizationName": "",
+  "authority": false,
+  "organizationId": null
+},
+{
+  "_id": {
+    "$oid": "68b1e8e2f735e869229a3cc2"
+  },
+  "username": "dsf1",
+  "password": "dsf1",
+  "dataspaceId": null,
+  "email": "bob.williams@dsf.com",
+  "firstName": "Bob",
+  "lastName": "Williams",
+  "organizationName": "",
+  "authority": false,
+  "organizationId": "68b1ea7ff735e869229a3cde"
+},
+{
+  "_id": {
+    "$oid": "68c8054f918777ffbb2597d6"
+  },
+  "username": "pasha",
+  "password": "pasha",
+  "dataspaceId": null,
+  "email": "pavel@21cconsultancy.com",
+  "firstName": "Pavel",
+  "lastName": "Kogut",
+  "organizationName": "",
+  "authority": false,
+  "organizationId": null
+}]

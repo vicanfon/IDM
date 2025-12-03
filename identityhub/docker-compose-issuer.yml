@@ -1,0 +1,20 @@
+services:
+
+  dataspace-issuer:
+    container_name: dataspace-issuer
+    image: nginx:1.27.4
+    hostname: dataspace-issuer
+    restart: unless-stopped
+    ports:
+      - "8370:80"
+    volumes:
+      - ./deployment/assets/issuer/nginx.conf:/etc/nginx/nginx.conf:ro
+      #- ./deployment/assets/issuer/did.docker.json:/var/www/.well-known/did.json:ro
+      - ./deployment/assets/issuer/did.identityhub.json:/var/www/issuer/.well-known/did.json:ro
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+
+networks:
+  default:
+    external: true
+    name: identity-nw

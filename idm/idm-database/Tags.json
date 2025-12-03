@@ -1,0 +1,496 @@
+[{
+  "_id": {
+    "$oid": "6839d77ab1841c8da9c7c33c"
+  },
+  "tagType": "DATASPACE",
+  "sortWeight": 4,
+  "text": "Agriculture"
+},
+{
+  "_id": {
+    "$oid": "6839d77ab1841c8da9c7c33d"
+  },
+  "tagType": "DATASPACE",
+  "sortWeight": 3,
+  "text": "Dataspaces"
+},
+{
+  "_id": {
+    "$oid": "6839d77ab1841c8da9c7c33e"
+  },
+  "tagType": "DATASPACE",
+  "sortWeight": 52,
+  "text": "Chemicals"
+},
+{
+  "_id": {
+    "$oid": "6839d77ab1841c8da9c7c33f"
+  },
+  "tagType": "DATASPACE",
+  "sortWeight": 0,
+  "text": "Construction"
+},
+{
+  "_id": {
+    "$oid": "6839d77ab1841c8da9c7c340"
+  },
+  "tagType": "DATASPACE",
+  "sortWeight": 0,
+  "text": "Materials"
+},
+{
+  "_id": {
+    "$oid": "6839d77ab1841c8da9c7c341"
+  },
+  "tagType": "DATASPACE",
+  "sortWeight": 2,
+  "text": "Construction Materials"
+},
+{
+  "_id": {
+    "$oid": "6839d77ab1841c8da9c7c342"
+  },
+  "tagType": "DATASPACE",
+  "sortWeight": 3,
+  "text": "Containers & Packaging"
+},
+{
+  "_id": {
+    "$oid": "6839d77ab1841c8da9c7c343"
+  },
+  "tagType": "DATASPACE",
+  "sortWeight": 0,
+  "text": "Packaging"
+},
+{
+  "_id": {
+    "$oid": "6839d77ab1841c8da9c7c344"
+  },
+  "tagType": "DATASPACE",
+  "sortWeight": 0,
+  "text": "Containers"
+},
+{
+  "_id": {
+    "$oid": "6839d77ab1841c8da9c7c345"
+  },
+  "tagType": "DATASPACE",
+  "sortWeight": 0,
+  "text": "Collaboration"
+},
+{
+  "_id": {
+    "$oid": "6839d77ab1841c8da9c7c346"
+  },
+  "tagType": "DATASPACE",
+  "sortWeight": 0,
+  "text": "Marine Transportation"
+},
+{
+  "_id": {
+    "$oid": "6839d77ab1841c8da9c7c347"
+  },
+  "tagType": "DATASPACE",
+  "sortWeight": 0,
+  "text": "Transportation"
+},
+{
+  "_id": {
+    "$oid": "6839d77ab1841c8da9c7c348"
+  },
+  "tagType": "DATASPACE",
+  "sortWeight": 0,
+  "text": "Logistics"
+},
+{
+  "_id": {
+    "$oid": "6839d77ab1841c8da9c7c349"
+  },
+  "tagType": "DATASPACE",
+  "sortWeight": 0,
+  "text": "Shipping"
+},
+{
+  "_id": {
+    "$oid": "6839d77ab1841c8da9c7c34a"
+  },
+  "tagType": "DATASPACE",
+  "sortWeight": 0,
+  "text": "Supply Chain"
+},
+{
+  "_id": {
+    "$oid": "6839d77ab1841c8da9c7c34b"
+  },
+  "tagType": "DATASPACE",
+  "sortWeight": 0,
+  "text": "Energy"
+},
+{
+  "_id": {
+    "$oid": "6839d77ab1841c8da9c7c34c"
+  },
+  "tagType": "DATASPACE",
+  "sortWeight": 0,
+  "text": "Electricity"
+},
+{
+  "_id": {
+    "$oid": "6839d77ab1841c8da9c7c34d"
+  },
+  "tagType": "DATASPACE",
+  "sortWeight": 0,
+  "text": "Renewable Energy"
+},
+{
+  "_id": {
+    "$oid": "6839d77ab1841c8da9c7c34e"
+  },
+  "tagType": "DATASPACE",
+  "sortWeight": 1,
+  "text": "Oil & Gas"
+},
+{
+  "_id": {
+    "$oid": "6839d77ab1841c8da9c7c34f"
+  },
+  "tagType": "DATASPACE",
+  "sortWeight": 0,
+  "text": "Mining"
+},
+{
+  "_id": {
+    "$oid": "6839d77ab1841c8da9c7c350"
+  },
+  "tagType": "DATASPACE",
+  "sortWeight": 0,
+  "text": "Metals & Mining"
+},
+{
+  "_id": {
+    "$oid": "6839d77ab1841c8da9c7c351"
+  },
+  "tagType": "DATASPACE",
+  "sortWeight": 20,
+  "text": "Finance"
+},
+{
+  "_id": {
+    "$oid": "6839d77ab1841c8da9c7c352"
+  },
+  "tagType": "DATASPACE",
+  "sortWeight": 0,
+  "text": "Transportation Infrastructure"
+},
+{
+  "_id": {
+    "$oid": "6839d77ab1841c8da9c7c353"
+  },
+  "tagType": "DATASPACE",
+  "sortWeight": 0,
+  "text": "Roads & Highways"
+},
+{
+  "_id": {
+    "$oid": "6839d77ab1841c8da9c7c354"
+  },
+  "tagType": "DATASPACE",
+  "sortWeight": 0,
+  "text": "Railways"
+},
+{
+  "_id": {
+    "$oid": "6839d77ab1841c8da9c7c355"
+  },
+  "tagType": "DATASPACE",
+  "sortWeight": 0,
+  "text": "Airports"
+},
+{
+  "_id": {
+    "$oid": "6839d77ab1841c8da9c7c356"
+  },
+  "tagType": "DATASPACE",
+  "sortWeight": 0,
+  "text": "Ports & Harbors"
+},
+{
+  "_id": {
+    "$oid": "6839d77ab1841c8da9c7c357"
+  },
+  "tagType": "DATASPACE",
+  "sortWeight": 0,
+  "text": "Telecommunications"
+},
+{
+  "_id": {
+    "$oid": "6839d77ab1841c8da9c7c358"
+  },
+  "tagType": "DATASPACE",
+  "sortWeight": 1,
+  "text": "Information Technology"
+},
+{
+  "_id": {
+    "$oid": "6839d77ab1841c8da9c7c359"
+  },
+  "tagType": "DATASPACE",
+  "sortWeight": 9,
+  "text": "Healthcare"
+},
+{
+  "_id": {
+    "$oid": "6839d77ab1841c8da9c7c35a"
+  },
+  "tagType": "DATASPACE",
+  "sortWeight": 0,
+  "text": "Education"
+},
+{
+  "_id": {
+    "$oid": "6839d77ab1841c8da9c7c35b"
+  },
+  "tagType": "DATASPACE",
+  "sortWeight": 1,
+  "text": "Government & Public Sector"
+},
+{
+  "_id": {
+    "$oid": "683a276d8ea60467e9cb41ee"
+  },
+  "text": "Test",
+  "tagType": "DATASPACE",
+  "sortWeight": 2
+},
+{
+  "_id": {
+    "$oid": "683a2db999627640c5b0eb9a"
+  },
+  "text": "Health",
+  "tagType": "DATASPACE",
+  "sortWeight": 8
+},
+{
+  "_id": {
+    "$oid": "683a2eae99627640c5b0ebad"
+  },
+  "text": "Unhealthy",
+  "tagType": "DATASPACE",
+  "sortWeight": -1
+},
+{
+  "_id": {
+    "$oid": "683a2eb699627640c5b0ebb6"
+  },
+  "text": "Healthy",
+  "tagType": "DATASPACE",
+  "sortWeight": 5
+},
+{
+  "_id": {
+    "$oid": "683a2fa699627640c5b0ebe7"
+  },
+  "text": "Heal",
+  "tagType": "DATASPACE",
+  "sortWeight": 3
+},
+{
+  "_id": {
+    "$oid": "683a3eb699627640c5b0ecac"
+  },
+  "text": "Hea",
+  "tagType": "DATASPACE",
+  "sortWeight": 0
+},
+{
+  "_id": {
+    "$oid": "683a40aa99627640c5b0ecc8"
+  },
+  "text": "He",
+  "tagType": "DATASPACE",
+  "sortWeight": 0
+},
+{
+  "_id": {
+    "$oid": "683a46eb99627640c5b0ecdc"
+  },
+  "text": "Hel",
+  "tagType": "DATASPACE",
+  "sortWeight": 0
+},
+{
+  "_id": {
+    "$oid": "684192b12e2f70be20650aca"
+  },
+  "text": "Stuart",
+  "tagType": "DATASPACE",
+  "sortWeight": -1
+},
+{
+  "_id": {
+    "$oid": "6852dd03be67ff1130ad0e36"
+  },
+  "text": "Solar Radiation",
+  "tagType": "DATASPACE",
+  "sortWeight": 0
+},
+{
+  "_id": {
+    "$oid": "6852dd0ebe67ff1130ad0e3d"
+  },
+  "text": "Tracking Precipitation",
+  "tagType": "DATASPACE",
+  "sortWeight": 0
+},
+{
+  "_id": {
+    "$oid": "685bf0b4153440520130851a"
+  },
+  "text": "Datafield",
+  "tagType": "DATASPACE",
+  "sortWeight": 0
+},
+{
+  "_id": {
+    "$oid": "685bf0b71534405201308527"
+  },
+  "text": "Temperature",
+  "tagType": "DATASPACE",
+  "sortWeight": 0
+},
+{
+  "_id": {
+    "$oid": "685bf0b9153440520130852c"
+  },
+  "text": "Iot",
+  "tagType": "DATASPACE",
+  "sortWeight": 4
+},
+{
+  "_id": {
+    "$oid": "685d2fce5cd2dc6eeac5fbf4"
+  },
+  "text": "Beverage",
+  "tagType": "DATASPACE",
+  "sortWeight": 4
+},
+{
+  "_id": {
+    "$oid": "685d2fd65cd2dc6eeac5fc0a"
+  },
+  "text": "Analytics Services",
+  "tagType": "DATASPACE",
+  "sortWeight": 0
+},
+{
+  "_id": {
+    "$oid": "686eb86c93fbe5388cb95abd"
+  },
+  "text": "Life",
+  "tagType": "DATASPACE",
+  "sortWeight": 0
+},
+{
+  "_id": {
+    "$oid": "686eb87593fbe5388cb95ac7"
+  },
+  "text": "Sciences",
+  "tagType": "DATASPACE",
+  "sortWeight": -1
+},
+{
+  "_id": {
+    "$oid": "686eb87b93fbe5388cb95ad1"
+  },
+  "text": "Services",
+  "tagType": "DATASPACE",
+  "sortWeight": 0
+},
+{
+  "_id": {
+    "$oid": "68b8642566a39f9c89e2b628"
+  },
+  "text": "Distributed",
+  "tagType": "DATASPACE",
+  "sortWeight": 11
+},
+{
+  "_id": {
+    "$oid": "68b8642b66a39f9c89e2b62b"
+  },
+  "text": "Identity",
+  "tagType": "DATASPACE",
+  "sortWeight": 1
+},
+{
+  "_id": {
+    "$oid": "68b8650b66a39f9c89e2b63f"
+  },
+  "text": "Identifier",
+  "tagType": "DATASPACE",
+  "sortWeight": 10
+},
+{
+  "_id": {
+    "$oid": "68b995a6f62eb5ddaeaa2810"
+  },
+  "text": "Something new",
+  "tagType": "DATASPACE",
+  "sortWeight": 0
+},
+{
+  "_id": {
+    "$oid": "68c0799c86484b6baa612ca8"
+  },
+  "text": "Food",
+  "tagType": "DATASPACE",
+  "sortWeight": 1
+},
+{
+  "_id": {
+    "$oid": "68c1b2ca0903388de766985f"
+  },
+  "text": "Data",
+  "tagType": "DATASPACE",
+  "sortWeight": 0
+},
+{
+  "_id": {
+    "$oid": "68c1b2ce0903388de7669862"
+  },
+  "text": "Share",
+  "tagType": "DATASPACE",
+  "sortWeight": 0
+},
+{
+  "_id": {
+    "$oid": "68c1b2d10903388de7669865"
+  },
+  "text": "Sharing",
+  "tagType": "DATASPACE",
+  "sortWeight": 0
+},
+{
+  "_id": {
+    "$oid": "68c1b2d40903388de7669868"
+  },
+  "text": "Links",
+  "tagType": "DATASPACE",
+  "sortWeight": 0
+},
+{
+  "_id": {
+    "$oid": "68c1de1e918777ffbb259772"
+  },
+  "text": "Security",
+  "tagType": "DATASPACE",
+  "sortWeight": 0
+},
+{
+  "_id": {
+    "$oid": "68cac12b818c0998f4be462a"
+  },
+  "tagType": "MARKETPLACE",
+  "sortWeight": 1,
+  "text": "Agriculture"
+}]

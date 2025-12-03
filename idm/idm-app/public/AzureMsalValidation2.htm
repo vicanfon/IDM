@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" />
+  <link rel="icon" href="/idm/favicon.ico">
+  <title>DS2 Identity Manager - Azure validator</title>
+</head>
+<body>
+  <div id="app">
+    This is a placehodler for Azure validation.
+  </div>
+  <!-- built files will be auto injected -->
+  <!--<script src="/idm/npm/@azure/msal-browser@4.21.1/lib/msal-browser.min.js"></script>-->
+  <script type="module">
+    import { PublicClientApplication } from "/idm/npm/@azure/msal-browser@4.21.1/lib/msal-browser.min.js";
+
+    const AzureConstants = {
+      TOKEN: 'ds2-azure-token',
+      CLIENT_ID: 'ds2-azure-client-id',
+      API_ID: 'ds2-azure-api-id',
+      FLOW_NAME: 'ds2-azure-flow-name'
+    };
+    var ResultStatus = {
+      SUCCESS: 'success',
+      FAILURE: 'failure',
+      ERROR: 'error'
+    };
+
+    window.addEventListener('load', function () {
+      document.getElementById('app').innerHTML = '<p>Azure validation in progress...</p>';
+
+      var apiId = localStorage.getItem(AzureConstants.API_ID); //`api://YOUR_PYTHON_API_CLIENT_ID/access_as_user`
+      var flowName = localStorage.getItem(AzureConstants.FLOW_NAME); //"https://.b2clogin.com/.onmicrosoft.com/YOUR_USER_FLOW_NAME",
+      var clientId = localStorage.getItem(AzureConstants.CLIENT_ID); //"YOUR_VUE_APP_CLIENT_ID", // Client ID of your Vue (SPA) app registration
+
+      console.log('Azure Client ID:', clientId);
+      console.log('Azure Flow Name:', flowName);
+      console.log('Azure Api ID:', apiId);
+
+      try {
+        
+        const msalConfig = {
+          auth: {
+            clientId: clientId,
+            authority: `https://.b2clogin.com/.onmicrosoft.com/${flowName}`,
+            knownAuthorities: [".b2clogin.com"],
+            redirectUri: "/idm/AzureMsalValidationWindow.htm", // Must match the one in your app registration
+          },
+          cache: {
+            cacheLocation: "sessionStorage", // or 'localStorage'
+            storeAuthStateInCookie: false,
+          },
+        };
+        const msalInstance = new msal.PublicClientApplication(msalConfig);
+        //const msalInstance = new PublicClientApplication(msalConfig);
+        // Define the scopes for the token request
+        const loginRequest = {
+          scopes: ["openid", "profile", "offline_access", `api://${apiId}/access_as_user`],
+        };
+
+        try {
+          msalInstance.loginRedirect(loginRequest);
+
+          window.opener.parent.postMessage(ResultStatus.SUCCESS, window.location);
+          //console.log("window.opener.location: ", window.opener.location);
+          //window.close();
+        } catch (err) {
+          // handle error
+          console.error('Azure Login failed:', err);
+          document.getElementById('app').innerHTML = '<p>Error Login into Azure. Please check the console for details.</p>';
+          window.opener.parent.postMessage(ResultStatus.FAILURE, window.location);
+          //window.close();
+        }
+      }
+      catch (err) {
+        // handle error
+        console.error('Azure initialization failed:', err);
+        document.getElementById('app').innerHTML = '<p>Error initializing Azure B2C. Please check the console for details.</p>';
+        window.opener.parent.postMessage(ResultStatus.FAILURE, window.location);
+        //window.close();
+      }
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,51 @@
+services:
+
+  postgres:
+    container_name: postgres
+    image: postgres:16.3-alpine3.20
+    hostname: postgres
+    restart: unless-stopped
+    ports:
+      - "5432:5432"
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    environment:
+      - POSTGRES_USER=root
+      - POSTGRES_PASSWORD=password
+    #   - POSTGRES_DB: ds2
+    volumes:
+      - ./database/init.sql:/docker-entrypoint-initdb.d/init.sql
+    #  - ./data/postgres:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U root"]
+      interval: 30s
+      timeout: 10s
+      retries: 5
+    logging:
+      options:
+        max-size: "10m"
+        max-file: "3"
+
+  # vault:
+  #   image: hashicorp/vault:1.18.5
+  #   container_name: vault
+  #   hostname: vault
+  #   restart: unless-stopped
+  #   ports:
+  #     - "8200:8200"
+  #   environment:
+  #     - VAULT_ADDR: http://0.0.0.0:8200
+  #     - VAULT_DEV_ROOT_TOKEN_ID: root
+  #   command: ["server", "-dev"]
+  #   cap_add:
+  #     - IPC_LOCK
+  #   #volumes:
+  #   #  - ds2_vault_data:/vault/file
+  #   logging:
+  #     options:
+  #       max-size: "10m"
+  #       max-file: "3"
+
+networks:
+  default:
+    name: identity-nw

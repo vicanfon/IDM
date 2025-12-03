@@ -1,0 +1,758 @@
+[{
+  "_id": {
+    "$oid": "680e87d2cb5bb4fa53986ea7"
+  },
+  "dataspaceId": "682cae99fa344d72f398956d",
+  "name": "DemoOrg",
+  "did": "did:web:consumer-identityhub%3A7083:DemoOrg",
+  "responsible": {
+    "name": "Barbara Garcia",
+    "email": "barbara.garcia@demo.org"
+  },
+  "validated": false,
+  "properties": {},
+  "updatedBy": "thesaly",
+  "createdAt": "2025-04-27T19:38:58.581000",
+  "createdBy": "demo",
+  "updatedAt": {
+    "$date": "2025-06-13T13:39:41.636Z"
+  },
+  "credentials": [
+    {
+      "verifiableCredentialId": "ad4821db-9579-4d1b-955b-0f0b07466cda",
+      "dataspaceId": "67d35bc21076a8a366257b63"
+    },
+    {
+      "verifiableCredentialId": "b729d298-fb22-4f4b-a8d8-a2f38b1baae1",
+      "dataspaceId": "681b2a470585f3d5b8fe5ff6"
+    }
+  ],
+  "validationData": {
+    "authorityEmail": "dataspace-admin@example.com",
+    "datToken": "",
+    "dapsIssuer": "http://localhost/auth",
+    "did": "",
+    "keycloakUrl": "",
+    "keycloakRealm": "",
+    "keycloakClientId": ""
+  },
+  "validationMethod": "dataspace_authority"
+},
+{
+  "_id": {
+    "$oid": "682b271efd6a16b546c0440d"
+  },
+  "name": "DemoSecond",
+  "did": "did:web:consumer-identityhub%3A7083:DemoSecond",
+  "responsible": {
+    "name": "David Jones",
+    "email": "david.jones@demosecond.com"
+  },
+  "validated": false,
+  "properties": {},
+  "updatedBy": "brian2",
+  "createdAt": "2025-05-19T12:42:06.961000",
+  "createdBy": "demo2",
+  "updatedAt": {
+    "$date": "2025-06-26T13:19:42.614Z"
+  },
+  "dataspaceId": "685d303c5cd2dc6eeac5fc0c",
+  "credentials": [],
+  "validationData": {
+    "authorityEmail": "dataspace-admin@example.com",
+    "datToken": "",
+    "dapsIssuer": "http://localhost/auth",
+    "did": "",
+    "keycloakUrl": "",
+    "keycloakRealm": "",
+    "keycloakClientId": ""
+  },
+  "validationMethod": "dataspace_authority"
+},
+{
+  "_id": {
+    "$oid": "682cbcf3fa344d72f3989584"
+  },
+  "name": "KronosSA",
+  "did": "did:web:consumer-identityhub%3A7083:KronosSA",
+  "responsible": {
+    "name": "Kronos Anderson",
+    "email": "kronos.anderson@kronos.com"
+  },
+  "validated": false,
+  "properties": {},
+  "updatedBy": "crownest",
+  "createdAt": {
+    "$date": "2025-05-20T17:33:39.612Z"
+  },
+  "createdBy": "kronos",
+  "updatedAt": {
+    "$date": "2025-05-26T20:03:11.152Z"
+  },
+  "dataspaceId": "682cb65ffa344d72f3989578",
+  "credentials": [
+    {
+      "verifiableCredentialId": "1a9660b7-a1cf-4af9-9d06-1672298ef357",
+      "dataspaceId": "682cbfe3fa344d72f3989594"
+    },
+    {
+      "verifiableCredentialId": "e4922bc9-d0b2-467e-9a6e-e54ab5e3ba70",
+      "dataspaceId": "686eb87e93fbe5388cb95ad3"
+    },
+    {
+      "verifiableCredentialId": "89a6c71f-95af-4dd3-976c-b74187f987d9",
+      "dataspaceId": "682cae99fa344d72f398956d"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "684ae369266a3eaef3cfca27"
+  },
+  "responsible": {
+    "name": "Murska Taylor ",
+    "email": "murska.taylor@murska.company.com"
+  },
+  "updatedBy": "murska.taylor",
+  "name": "Company_at_Murska",
+  "validated": false,
+  "dataspaceId": "684ae369266a3eaef3cfca25",
+  "createdBy": "murska.taylor",
+  "createdAt": {
+    "$date": "2025-06-12T14:25:45.684Z"
+  },
+  "updatedAt": {
+    "$date": "2025-06-12T14:25:45.684Z"
+  },
+  "did": "did:web:consumer-identityhub%3A7083:Company_at_Murska"
+},
+{
+  "_id": {
+    "$oid": "6852daa143157d47be97279f"
+  },
+  "responsible": {
+    "name": "Crownest Brown",
+    "email": "crownest.brown@crownest.com"
+  },
+  "updatedBy": "crownest",
+  "name": "CrownestSA",
+  "validated": false,
+  "dataspaceId": "682cb65ffa344d72f3989578",
+  "createdBy": "crownest",
+  "createdAt": {
+    "$date": "2025-06-18T15:26:25.672Z"
+  },
+  "updatedAt": {
+    "$date": "2025-06-18T15:26:25.672Z"
+  },
+  "did": "did:web:consumer-identityhub%3A7083:CrownestSA",
+  "credentials": [
+    {
+      "verifiableCredentialId": "8aef198f-b8b7-491f-a228-c1d32e8fbe93",
+      "dataspaceId": "682cae99fa344d72f398956d"
+    },
+    {
+      "verifiableCredentialId": "14b7d311-5914-40c6-afeb-c364e2e86110",
+      "dataspaceId": "682cbfe3fa344d72f3989594"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6852dd9643157d47be9727d7"
+  },
+  "responsible": {
+    "name": "Thesaly Johnson",
+    "email": "thesaly.johnson@thesaly.university.com"
+  },
+  "updatedBy": "thesaly",
+  "name": "ThesalyUniversity",
+  "validated": false,
+  "dataspaceId": "682cb65ffa344d72f3989578",
+  "createdBy": "thesaly",
+  "createdAt": {
+    "$date": "2025-06-18T15:39:02.042Z"
+  },
+  "updatedAt": {
+    "$date": "2025-06-18T15:39:02.042Z"
+  },
+  "did": "did:web:consumer-identityhub%3A7083:ThesalyUniversity"
+},
+{
+  "_id": {
+    "$oid": "6852e1b143157d47be9727f5"
+  },
+  "responsible": {
+    "name": "David Jones",
+    "email": "david.jones@itc-cluster.com"
+  },
+  "updatedBy": "itc_cluster",
+  "name": "InnTechnologyCluster",
+  "validated": false,
+  "dataspaceId": "682cbfe3fa344d72f3989594",
+  "createdBy": "itc_cluster",
+  "createdAt": {
+    "$date": "2025-06-18T15:56:33.920Z"
+  },
+  "updatedAt": {
+    "$date": "2025-06-18T15:56:33.920Z"
+  },
+  "did": "did:web:consumer-identityhub%3A7083:InnTechnologyCluster"
+},
+{
+  "_id": {
+    "$oid": "685bf3cb153440520130853a"
+  },
+  "responsible": {
+    "name": "Alan DSAOps",
+    "email": "alan@dsaops1.com"
+  },
+  "updatedBy": "keycloak-authentication",
+  "name": "DSAOps1",
+  "validated": true,
+  "dataspaceId": "685bf3cb1534405201308538",
+  "createdBy": "alan",
+  "createdAt": "2025-06-25T13:04:11.653000",
+  "updatedAt": {
+    "$date": "2025-08-16T01:55:35.708Z"
+  },
+  "did": "did:web:consumer-identityhub%3A7083:DSAOps1",
+  "properties": {},
+  "validationDate": {
+    "$date": "2025-08-16T01:55:32.873Z"
+  },
+  "validationMethod": "keycloak",
+  "credentials": [
+    {
+      "verifiableCredentialId": "b323643c-fc47-4060-a0f0-878517f9781c",
+      "dataspaceId": "682cb65ffa344d72f3989578"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "685bf5c71534405201308559"
+  },
+  "name": "xfarms1",
+  "did": "did:web:consumer-identityhub%3A7083:xfarms1",
+  "responsible": {
+    "name": "Xavier Farms",
+    "email": "xavier@xfarms.com"
+  },
+  "validated": false,
+  "validationMethod": "dataspace_authority",
+  "validationData": {
+    "authorityEmail": "dataspace-admin@example.com",
+    "datToken": "",
+    "dapsIssuer": "http://localhost/auth",
+    "did": "",
+    "keycloakUrl": "",
+    "keycloakRealm": "",
+    "keycloakClientId": ""
+  },
+  "properties": {},
+  "updatedBy": "alan",
+  "createdBy": "xavier",
+  "createdAt": {
+    "$date": "2025-06-25T13:12:39.840Z"
+  },
+  "updatedAt": {
+    "$date": "2025-06-25T13:13:10.636Z"
+  },
+  "dataspaceId": "685bf3cb1534405201308538",
+  "credentials": [
+    {
+      "verifiableCredentialId": "9e0d7f01-83e1-47c9-bdc4-4b0ac05ed539",
+      "dataspaceId": "682cb65ffa344d72f3989578"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "685bf87a1534405201308596"
+  },
+  "responsible": {
+    "name": "brian dsb",
+    "email": "brian@dsbops1.com"
+  },
+  "updatedBy": "brian1",
+  "name": "DSBOps1",
+  "validated": false,
+  "dataspaceId": "685bf87a1534405201308594",
+  "createdBy": "brian1",
+  "createdAt": {
+    "$date": "2025-06-25T13:24:10.630Z"
+  },
+  "updatedAt": {
+    "$date": "2025-06-25T13:24:10.630Z"
+  },
+  "did": "did:web:consumer-identityhub%3A7083:DSBOps1"
+},
+{
+  "_id": {
+    "$oid": "685d08ca5cd2dc6eeac5fb39"
+  },
+  "name": "xfarms2",
+  "did": "did:web:consumer-identityhub%3A7083:xfarms2",
+  "responsible": {
+    "name": "Xavier2 Xfarms2",
+    "email": "xavier2@xfarms2.com"
+  },
+  "validated": false,
+  "validationMethod": "dataspace_authority",
+  "validationData": {
+    "authorityEmail": "dataspace-admin@example.com",
+    "datToken": "",
+    "dapsIssuer": "http://localhost/auth",
+    "did": "",
+    "keycloakUrl": "",
+    "keycloakRealm": "",
+    "keycloakClientId": ""
+  },
+  "properties": {},
+  "updatedBy": "brian1",
+  "createdBy": "xavier2",
+  "createdAt": {
+    "$date": "2025-06-26T08:46:02.777Z"
+  },
+  "updatedAt": {
+    "$date": "2025-06-26T08:46:53.430Z"
+  },
+  "dataspaceId": "685bf87a1534405201308594",
+  "credentials": [
+    {
+      "verifiableCredentialId": "4e8604a8-2842-4db6-b688-b234fea3343b",
+      "dataspaceId": "685bf3cb1534405201308538"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "685d322e5cd2dc6eeac5fc50"
+  },
+  "name": "ybeer2",
+  "did": "did:web:consumer-identityhub%3A7083:ybeer2",
+  "responsible": {
+    "name": "Yvette2 Ybeer2",
+    "email": "yvette2@ybeer2.com"
+  },
+  "validated": false,
+  "validationMethod": "dataspace_authority",
+  "validationData": {
+    "authorityEmail": "dataspace-admin@example.com",
+    "datToken": "",
+    "dapsIssuer": "http://localhost/auth",
+    "did": "",
+    "keycloakUrl": "",
+    "keycloakRealm": "",
+    "keycloakClientId": ""
+  },
+  "properties": {},
+  "updatedBy": "brian2",
+  "createdBy": "yvette2",
+  "createdAt": {
+    "$date": "2025-06-26T11:42:38.946Z"
+  },
+  "updatedAt": {
+    "$date": "2025-06-26T11:42:43.752Z"
+  },
+  "dataspaceId": "685d303c5cd2dc6eeac5fc0c",
+  "credentials": [
+    {
+      "verifiableCredentialId": "8f2f4001-b23e-4976-840a-51e603efa2a7",
+      "dataspaceId": "685bf3cb1534405201308538"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6863c6ff42f1731caa0d7c03"
+  },
+  "name": "ybeer3",
+  "did": "did:web:consumer-identityhub%3A7083:ybeer3",
+  "responsible": {
+    "name": "Yvette3 Ybeer3",
+    "email": "yvette3@ybeer3.com"
+  },
+  "validated": false,
+  "validationMethod": "dataspace_authority",
+  "validationData": {
+    "authorityEmail": "dataspace-admin@example.com",
+    "datToken": "",
+    "dapsIssuer": "http://localhost/auth",
+    "did": "",
+    "keycloakUrl": "",
+    "keycloakRealm": "",
+    "keycloakClientId": ""
+  },
+  "properties": {},
+  "updatedBy": "brian5",
+  "createdBy": "yvette3",
+  "createdAt": {
+    "$date": "2025-07-01T11:31:11.491Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-01T11:31:20.568Z"
+  },
+  "dataspaceId": "6863c4f542f1731caa0d7bad",
+  "credentials": [
+    {
+      "verifiableCredentialId": "bac17cc5-39b5-405a-bc70-8960aefe7b1d",
+      "dataspaceId": "685bf3cb1534405201308538"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "68652b0742f1731caa0d7c88"
+  },
+  "responsible": {
+    "name": "Antonis Mpantis",
+    "email": "a.mpantis@atc.gr"
+  },
+  "updatedBy": "atc_test_user",
+  "name": "ATC",
+  "validated": false,
+  "dataspaceId": "68652b0742f1731caa0d7c86",
+  "createdBy": "atc_test_user",
+  "createdAt": {
+    "$date": "2025-07-02T12:50:15.102Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-02T12:50:15.102Z"
+  },
+  "did": "did:web:192.168.50.231%3A7083:ATC"
+},
+{
+  "_id": {
+    "$oid": "686ba48a42f1731caa0d7e03"
+  },
+  "name": "ybeer6",
+  "did": "did:web:consumer-identityhub%3A7083:ybeer6",
+  "responsible": {
+    "name": "yvette6 yvette6",
+    "email": "yvette6@ybeer6.com"
+  },
+  "validated": false,
+  "validationMethod": "dataspace_authority",
+  "validationData": {
+    "authorityEmail": "dataspace-admin@example.com",
+    "datToken": "",
+    "dapsIssuer": "http://localhost/auth",
+    "did": "",
+    "keycloakUrl": "",
+    "keycloakRealm": "",
+    "keycloakClientId": ""
+  },
+  "properties": {},
+  "updatedBy": "brian6",
+  "createdBy": "yvette6",
+  "createdAt": {
+    "$date": "2025-07-07T10:42:18.600Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-07T10:42:26.708Z"
+  },
+  "dataspaceId": "686ba1fd42f1731caa0d7d77",
+  "credentials": [
+    {
+      "verifiableCredentialId": "c45a90b3-e7f1-4586-8b50-818c3f6e3901",
+      "dataspaceId": "685bf3cb1534405201308538"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "686eb87e93fbe5388cb95ad5"
+  },
+  "responsible": {
+    "name": "John Doh",
+    "email": "john.doh@dsa.com"
+  },
+  "updatedBy": "dsa1",
+  "name": "DataspaceA",
+  "validated": false,
+  "dataspaceId": "686eb87e93fbe5388cb95ad3",
+  "createdBy": "dsa1",
+  "createdAt": {
+    "$date": "2025-07-09T18:44:14.869Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-09T18:44:14.869Z"
+  },
+  "did": "did:web:consumer-identityhub%3A7083:DataspaceA"
+},
+{
+  "_id": {
+    "$oid": "68751f284fa6ac7b0502b64b"
+  },
+  "responsible": {
+    "name": "b b",
+    "email": "brian8@mail.com"
+  },
+  "updatedBy": "brian8",
+  "name": "DSBops8",
+  "validated": false,
+  "dataspaceId": "68751f284fa6ac7b0502b649",
+  "createdBy": "brian8",
+  "createdAt": {
+    "$date": "2025-07-14T15:15:52.487Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-14T15:15:52.487Z"
+  },
+  "did": "did:web:consumer-identityhub%3A7083:DSBops8"
+},
+{
+  "_id": {
+    "$oid": "687520e54fa6ac7b0502b676"
+  },
+  "name": "ybeer8",
+  "did": "did:web:consumer-identityhub%3A7083:ybeer8",
+  "responsible": {
+    "name": "yvette8 yvette8",
+    "email": "yvette8@ybeer8.com"
+  },
+  "validated": false,
+  "validationMethod": "dataspace_authority",
+  "validationData": {
+    "authorityEmail": "dataspace-admin@example.com",
+    "datToken": "",
+    "dapsIssuer": "http://localhost/auth",
+    "did": "",
+    "keycloakUrl": "",
+    "keycloakRealm": "",
+    "keycloakClientId": ""
+  },
+  "properties": {},
+  "updatedBy": "brian8",
+  "createdBy": "yvette8",
+  "createdAt": {
+    "$date": "2025-07-14T15:23:17.734Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-14T15:23:33.509Z"
+  },
+  "dataspaceId": "68751f284fa6ac7b0502b649",
+  "credentials": [
+    {
+      "verifiableCredentialId": "18cf7b23-7428-4cf7-9bf4-37faa50ad929",
+      "dataspaceId": "685bf3cb1534405201308538"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "68763a124fa6ac7b0502b744"
+  },
+  "responsible": {
+    "name": "b b",
+    "email": "brian@dsb.com"
+  },
+  "updatedBy": "brian",
+  "name": "dsbops",
+  "validated": false,
+  "dataspaceId": "68763a124fa6ac7b0502b742",
+  "createdBy": "brian",
+  "createdAt": {
+    "$date": "2025-07-15T11:22:58.363Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-15T11:22:58.363Z"
+  },
+  "did": "did:web:consumer-identityhub%3A7083:dsbops",
+  "credentials": []
+},
+{
+  "_id": {
+    "$oid": "68763cb64fa6ac7b0502b7ab"
+  },
+  "name": "ybeer",
+  "did": "did:web:consumer-identityhub%3A7083:ybeer",
+  "responsible": {
+    "name": "yvette yvette",
+    "email": "yvette@ybeer.com"
+  },
+  "validated": false,
+  "validationMethod": "dataspace_authority",
+  "validationData": {
+    "authorityEmail": "dataspace-admin@example.com",
+    "datToken": "",
+    "dapsIssuer": "http://localhost/auth",
+    "did": "",
+    "keycloakUrl": "",
+    "keycloakRealm": "",
+    "keycloakClientId": ""
+  },
+  "properties": {},
+  "updatedBy": "brian",
+  "createdBy": "yvette",
+  "createdAt": {
+    "$date": "2025-07-15T11:34:14.466Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-15T11:34:26.888Z"
+  },
+  "dataspaceId": "68763a124fa6ac7b0502b742",
+  "credentials": [
+    {
+      "verifiableCredentialId": "0ff01d12-2a13-4922-bf7b-982e52517ce5",
+      "dataspaceId": "685bf3cb1534405201308538"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "689fed073d3e492a2be00fae"
+  },
+  "name": "DataspaceB",
+  "did": "did:web:consumer-identityhub%3A7083:DataspaceB",
+  "responsible": {
+    "name": "Mateo Martinez",
+    "email": "mateo.martinez@dsb.com"
+  },
+  "validated": false,
+  "properties": {},
+  "updatedBy": "dsb1",
+  "updatedAt": {
+    "$date": "2025-08-16T02:29:27.864Z"
+  },
+  "createdAt": {
+    "$date": "2025-08-16T02:29:27.864Z"
+  },
+  "createdBy": "dsb1"
+},
+{
+  "_id": {
+    "$oid": "68a3864782205f70c60cc235"
+  },
+  "name": "DataspaceD",
+  "did": "did:web:consumer-identityhub%3A7083:DataspaceD",
+  "responsible": {
+    "name": "Olivia Smith",
+    "email": "olivia.smith@dsd.com"
+  },
+  "validated": true,
+  "properties": {},
+  "updatedBy": "keycloak-authentication",
+  "updatedAt": {
+    "$date": "2025-08-28T20:44:02.318Z"
+  },
+  "createdAt": "2025-08-18T20:00:07.850000",
+  "createdBy": "dsd1",
+  "validationDate": {
+    "$date": "2025-08-28T20:43:59.177Z"
+  },
+  "validationMethod": "keycloak",
+  "dataspaceId": "682cae99fa344d72f398956d",
+  "credentials": [
+    {
+      "verifiableCredentialId": "c21d8ccd-d2a7-419e-9b83-1bfb0ec886c0",
+      "dataspaceId": "682cb65ffa344d72f3989578"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "68a4f12d217018b1142a7643"
+  },
+  "name": "KronosSA",
+  "did": "did:web:consumer-identityhub%3A7083:KronosSA",
+  "responsible": {
+    "name": "Kronos Anderson",
+    "email": "kronos.anderson@kronos.com"
+  },
+  "validated": true,
+  "properties": {},
+  "updatedBy": "crownest",
+  "updatedAt": {
+    "$date": "2025-08-27T14:21:58.445Z"
+  },
+  "createdAt": "2025-08-19T21:48:29.607000",
+  "createdBy": "kronos",
+  "validationDate": {
+    "$date": "2025-08-27T14:21:58.375Z"
+  },
+  "validationMethod": "dataspace-authority",
+  "dataspaceId": "682cb65ffa344d72f3989578",
+  "credentials": [
+    {
+      "verifiableCredentialId": "a6c52547-b3f3-48e6-b8e4-890ed38b2e86",
+      "dataspaceId": "682cae99fa344d72f398956d"
+    },
+    {
+      "verifiableCredentialId": "e220ab47-081a-48d5-828d-36a94730c183",
+      "dataspaceId": "685bf3cb1534405201308538"
+    },
+    {
+      "verifiableCredentialId": "b12ce804-4ccd-48f4-9211-d47fac9a1f85",
+      "dataspaceId": "686eb87e93fbe5388cb95ad3"
+    },
+    {
+      "verifiableCredentialId": "065e8f6a-1259-4cc2-aa86-db94a7df10be",
+      "dataspaceId": "682cbfe3fa344d72f3989594"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "68b05355814501293288fbe6"
+  },
+  "name": "DataspaceC",
+  "did": "did:web:consumer-identityhub%3A7083:DataspaceC",
+  "responsible": {
+    "name": "Liam Johnson",
+    "email": "liam.johnson@dsc.com"
+  },
+  "validated": true,
+  "properties": {},
+  "updatedBy": "keycloak-authentication",
+  "updatedAt": {
+    "$date": "2025-08-28T13:02:29.323Z"
+  },
+  "createdAt": {
+    "$date": "2025-08-28T13:02:13.578Z"
+  },
+  "createdBy": "dsc1",
+  "validationDate": {
+    "$date": "2025-08-28T13:02:29.041Z"
+  },
+  "validationMethod": "keycloak",
+  "dataspaceId": "682cae99fa344d72f398956d",
+  "credentials": [
+    {
+      "verifiableCredentialId": "653f94a9-7a8d-4577-a7eb-5d22b9b13742",
+      "dataspaceId": "682cb65ffa344d72f3989578"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "68b1ea7ff735e869229a3cde"
+  },
+  "name": "DataspaceF",
+  "did": "did:web:consumer-identityhub%3A7083:DataspaceF",
+  "responsible": {
+    "name": "Bob Williams",
+    "email": "bob.williams@dsf.com"
+  },
+  "validated": true,
+  "properties": {},
+  "updatedBy": "keycloak-authentication",
+  "updatedAt": {
+    "$date": "2025-09-01T15:09:28.146Z"
+  },
+  "createdAt": "2025-08-29T17:59:27.524000",
+  "createdBy": "dsf1",
+  "validationDate": {
+    "$date": "2025-09-01T15:09:27.902Z"
+  },
+  "validationMethod": "keycloak",
+  "dataspaceId": "682cae99fa344d72f398956d",
+  "credentials": [
+    {
+      "verifiableCredentialId": "bd65d6f2-7ea6-41cd-b671-d8d1b07fd8d9",
+      "dataspaceId": "682cb65ffa344d72f3989578"
+    }
+  ]
+}]

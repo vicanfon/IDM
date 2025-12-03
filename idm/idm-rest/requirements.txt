@@ -1,0 +1,21 @@
+# Adding HTTP components
+# urllib3==2.3.0
+requests==2.32.3
+# websockets==15.0
+
+# Adding components for FastAPI
+pydantic==2.10.6
+uvicorn==0.34.0
+fastapi==0.115.8
+python-multipart==0.0.20
+
+# Adding components for Databases
+pymongo==4.11.1
+
+# Authentication components 
+cryptography==43.0.3
+PyJWT==2.10.1
+python-keycloak==5.7.0
+
+minio==7.2.16
+authlib==1.6.5

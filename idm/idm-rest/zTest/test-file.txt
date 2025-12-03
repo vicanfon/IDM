@@ -1,0 +1,59 @@
+Param
+
+Type
+
+Description
+
+endpoint
+
+str
+
+Hostname of a S3 service.
+
+access_key
+
+str
+
+(Optional) Access key (aka user ID) of your account in S3 service.
+
+secret_key
+
+str
+
+(Optional) Secret Key (aka password) of your account in S3 service.
+
+session_token
+
+str
+
+(Optional) Session token of your account in S3 service.
+
+secure
+
+bool
+
+(Optional) Flag to indicate to use secure (TLS) connection to S3 service or not.
+
+region
+
+str
+
+(Optional) Region name of buckets in S3 service.
+
+http_client
+
+urllib3.poolmanager.PoolManager
+
+(Optional) Customized HTTP client.
+
+credentials
+
+minio.credentials.Provider
+
+(Optional) Credentials provider of your account in S3 service.
+
+cert_check
+
+bool
+
+(Optional) Flag to check on server certificate for HTTPS connection.

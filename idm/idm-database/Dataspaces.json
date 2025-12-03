@@ -1,0 +1,418 @@
+[{
+  "_id": {
+    "$oid": "682cae99fa344d72f398956d"
+  },
+  "responsible": {
+    "name": "Thesaly Johnson",
+    "email": "thesaly.johnson@thesaly.university.com"
+  },
+  "name": "DigiAgro",
+  "properties": {
+    "industrialSector": {
+      "value": "302020",
+      "text": "Food Products"
+    },
+    "website": "https://digiagro.com/",
+    "description": "DigiAgro is an innovative agricultural data space that securely collects and integrates diverse farming information while preserving farmer data sovereignty. The platform aggregates farmer profiles, crop management practices, and field specifications alongside IoT-gathered soil conditions and environmental measurements. DigiAgro incorporates local weather station data tracking precipitation, solar radiation, and wind patterns, while also processing camera-based crop imagery for growth monitoring and health assessment. Through federated learning technology, the platform enables secure model updates from edge devices without compromising sensitive farm data. This comprehensive ecosystem empowers farmers to make informed decisions that optimize yields and sustainability through transparent, controlled data sharing.",
+    "tagList": [
+      "Agriculture",
+      "Solar Radiation",
+      "Tracking Precipitation"
+    ]
+  },
+  "did": "did:web:digiagro.com",
+  "updatedBy": "thesaly",
+  "updatedAt": {
+    "$date": "2025-06-18T15:36:51.243Z"
+  },
+  "createdAt": "2025-05-20T16:32:25.919000",
+  "createdBy": "thesaly",
+  "accessLevel": 3,
+  "members": 1,
+  "organization": {
+    "responsible": {
+      "name": "Thesaly Johnson",
+      "email": "thesaly.johnson@thesaly.university.com"
+    },
+    "updatedBy": "thesaly",
+    "name": "ThesalyUniversity"
+  },
+  "validationMethod": {
+    "validationMethod": "keycloak",
+    "validationData": {
+      "keycloakUrl": "https://robetarme.icelab.cloud/keycloak/",
+      "keycloakRealm": "vue",
+      "keycloakClientId": "pub-client"
+    }
+  }
+},
+{
+  "_id": {
+    "$oid": "682cb65ffa344d72f3989578"
+  },
+  "responsible": {
+    "name": "Crownest Brown",
+    "email": "crownest.brown@crownest.com"
+  },
+  "name": "AgroScience",
+  "properties": {
+    "industrialSector": {
+      "value": "302020",
+      "text": "Food Products"
+    },
+    "website": "https://agroscience.com/",
+    "description": "AgroScience is a comprehensive agricultural data space designed to revolutionize farming through advanced data analytics and collaboration. At the core of AgroScience are diverse datasets from farmers, including detailed farm specifications, crop management practices, and field characteristics. The platform integrates IoT-generated field data capturing soil conditions (moisture, temperature, water potential) and environmental measurements (air temperature, humidity, leaf wetness). Weather station data providing solar radiation, wind speed, and precipitation information is seamlessly incorporated, alongside camera-based imagery for crop growth monitoring and analysis",
+    "tagList": [
+      "Agriculture",
+      "Dataspace",
+      "Science"
+    ]
+  },
+  "did": "did:web:agroscience.com",
+  "updatedBy": "crownest",
+  "updatedAt": {
+    "$date": "2025-09-16T12:22:11.763Z"
+  },
+  "createdAt": "2025-05-20T17:05:35.229000",
+  "createdBy": "crownest",
+  "accessLevel": 3,
+  "members": 4,
+  "organization": {
+    "responsible": {
+      "name": "Crownest Brown",
+      "email": "crownest.brown@crownest.com"
+    },
+    "updatedBy": "crownest",
+    "name": "CrownestSA",
+    "validated": false,
+    "dataspaceId": "682cb65ffa344d72f3989578",
+    "createdBy": "crownest",
+    "createdAt": "2025-06-18T15:26:25.672000",
+    "updatedAt": "2025-06-18T15:26:25.672000",
+    "did": "did:web:consumer-identityhub%3A7083:CrownestSA",
+    "credentials": [
+      {
+        "verifiableCredentialId": "8aef198f-b8b7-491f-a228-c1d32e8fbe93",
+        "dataspaceId": "682cae99fa344d72f398956d"
+      },
+      {
+        "verifiableCredentialId": "14b7d311-5914-40c6-afeb-c364e2e86110",
+        "dataspaceId": "682cbfe3fa344d72f3989594"
+      }
+    ],
+    "id": "6852daa143157d47be97279f"
+  },
+  "validationMethod": {
+    "validationMethod": "daps",
+    "validationData": {
+      "did": "did:web:agroscience.com",
+      "authorityEmail": "crownest.brown@crownest.com",
+      "dapsIssuer": "https://194.177.207.37:8443/auth/"
+    }
+  }
+},
+{
+  "_id": {
+    "$oid": "682cbfe3fa344d72f3989594"
+  },
+  "responsible": {
+    "name": "David Jones",
+    "email": "david.jones@itc-cluster.com"
+  },
+  "name": "DIH AGRIFOOD",
+  "properties": {
+    "industrialSector": {
+      "value": "302020",
+      "text": "Food Products"
+    },
+    "website": "https://itc-cluster.com/",
+    "description": "DIH AGRIFOOD Data Space (DADS) is a federally organised data-sharing platform where data from the agri-food sector is shared on the basis of pre-known policies and rules defined by the data management model.",
+    "tagList": [
+      "Agriculture"
+    ]
+  },
+  "did": "did:web:itc-cluster.com",
+  "updatedBy": "itc_cluster",
+  "updatedAt": {
+    "$date": "2025-06-18T16:00:52.265Z"
+  },
+  "createdAt": "2025-05-20T17:46:11.325000",
+  "createdBy": "itc_cluster",
+  "accessLevel": 3,
+  "members": 1,
+  "organization": {
+    "responsible": {
+      "name": "David Jones",
+      "email": "david.jones@itc-cluster.com"
+    },
+    "updatedBy": "itc_cluster",
+    "name": "InnTechnologyCluster",
+    "validated": false,
+    "dataspaceId": "682cbfe3fa344d72f3989594",
+    "createdBy": "itc_cluster",
+    "createdAt": "2025-06-18T15:56:33.920000",
+    "updatedAt": "2025-06-18T15:56:33.920000",
+    "did": "did:web:192.168.50.231%3A7083:InnTechnologyCluster",
+    "id": "6852e1b143157d47be9727f5"
+  },
+  "validationMethod": {
+    "validationMethod": "daps",
+    "validationData": {
+      "dapsIssuer": "https://194.177.207.37:8443/auth/token"
+    }
+  }
+},
+{
+  "_id": {
+    "$oid": "685bf3cb1534405201308538"
+  },
+  "name": "DSA",
+  "responsible": {
+    "name": "Alan Dsaops",
+    "email": "alan@dsaops.com"
+  },
+  "properties": {
+    "industrialSector": {
+      "value": "352010",
+      "text": "Biotechnology"
+    },
+    "website": "",
+    "description": "This dataspace in the agriculture field offer services providing real-time data about crop fields, soil moisture, temperature, estimated time to recollection",
+    "tagList": [
+      "Datafield",
+      "Temperature",
+      "Iot"
+    ]
+  },
+  "accessLevel": 3,
+  "updatedBy": "alan",
+  "organization": {
+    "responsible": {
+      "name": "Alan DSAOps",
+      "email": "alan@dsaops1.com"
+    },
+    "updatedBy": "keycloak-authentication",
+    "name": "DSAOps1",
+    "validated": true,
+    "dataspaceId": "682cae99fa344d72f398956d",
+    "createdBy": "alan",
+    "createdAt": "2025-06-25T13:04:11.653000",
+    "updatedAt": "2025-08-16T01:55:35.708000",
+    "did": "did:web:consumer-identityhub%3A7083:DSAOps1",
+    "properties": {},
+    "validationDate": "2025-08-16T01:55:32.873000",
+    "validationMethod": "keycloak",
+    "credentials": [
+      {
+        "verifiableCredentialId": "d84395da-0f44-4441-9016-0e94466644f5",
+        "dataspaceId": "682cb65ffa344d72f3989578"
+      }
+    ],
+    "id": "685bf3cb153440520130853a"
+  },
+  "updatedAt": {
+    "$date": "2025-08-27T00:47:27.031Z"
+  },
+  "createdAt": "2025-06-25T13:04:11.630000",
+  "createdBy": "alan",
+  "members": 1,
+  "validationMethod": {
+    "validationMethod": "daps",
+    "validationData": {
+      "authorityEmail": "alan@dsaops.com",
+      "dapsIssuer": "https://194.177.207.37:8443"
+    }
+  }
+},
+{
+  "_id": {
+    "$oid": "685bf87a1534405201308594"
+  },
+  "name": "DSC",
+  "responsible": {
+    "name": "brian dsc",
+    "email": "brian@dsbops1.com"
+  },
+  "properties": {
+    "industrialSector": {
+      "value": "401010",
+      "text": "Banks"
+    },
+    "website": "",
+    "description": "ioioethewrthk",
+    "tagList": [
+      "Iot"
+    ]
+  },
+  "accessLevel": 3,
+  "updatedBy": "brian1",
+  "organization": {
+    "responsible": {
+      "name": "brian dsb",
+      "email": "brian@dsbops1.com"
+    },
+    "updatedBy": "brian1",
+    "name": "DSBOps1",
+    "validated": false,
+    "dataspaceId": "685bf87a1534405201308594",
+    "createdBy": "brian1",
+    "createdAt": "2025-06-25T13:24:10.630000",
+    "updatedAt": "2025-06-25T13:24:10.630000",
+    "did": "did:web:consumer-identityhub%3A7083:DSBOps1",
+    "id": "685bf87a1534405201308596"
+  },
+  "updatedAt": {
+    "$date": "2025-08-29T17:49:59.222Z"
+  },
+  "createdAt": "2025-06-25T13:24:10.613000",
+  "createdBy": "brian1",
+  "members": 2,
+  "validationMethod": {
+    "validationMethod": "azure-ad-b2c",
+    "validationData": {
+      "azureClienId": "APP_CLIENT_ID",
+      "azureFlowName": "FLOW_NAME",
+      "azureApiId": "API_CLIENT_ID"
+    }
+  }
+},
+{
+  "_id": {
+    "$oid": "68652b0742f1731caa0d7c86"
+  },
+  "name": "ATC",
+  "responsible": {
+    "name": "Antonis Mpantis",
+    "email": "a.mpantis@atc.gr"
+  },
+  "properties": {
+    "industrialSector": {
+      "value": "451030",
+      "text": "Software"
+    },
+    "website": "https://ilab.atc.gr",
+    "description": "ATC's i-Lab data space aims to provide a virtual space for data exchange where developers can access and utilize data from various sources in a secure and efficient manner. They can be used to test or build applications that require access to data from multiple sources.",
+    "tagList": []
+  },
+  "accessLevel": 2,
+  "updatedBy": "atc_test_user",
+  "organization": {
+    "responsible": {
+      "name": "Antonis Mpantis",
+      "email": "a.mpantis@atc.gr"
+    },
+    "updatedBy": "atc_test_user",
+    "name": "ATC"
+  },
+  "updatedAt": {
+    "$date": "2025-07-02T12:50:15.083Z"
+  },
+  "createdAt": {
+    "$date": "2025-07-02T12:50:15.083Z"
+  },
+  "createdBy": "atc_test_user"
+},
+{
+  "_id": {
+    "$oid": "686eb87e93fbe5388cb95ad3"
+  },
+  "name": "DataspaceA",
+  "responsible": {
+    "name": "John Doh",
+    "email": "john.doh@dsa.com"
+  },
+  "properties": {
+    "industrialSector": {
+      "value": "352030",
+      "text": "Life Sciences Tools & Services"
+    },
+    "website": "",
+    "description": "",
+    "tagList": [
+      "Life",
+      "Services",
+      "Dataspaces",
+      "Food"
+    ]
+  },
+  "accessLevel": 3,
+  "updatedBy": "dsa1",
+  "organization": {
+    "responsible": {
+      "name": "John Doh",
+      "email": "john.doh@dsa.com"
+    },
+    "updatedBy": "dsa1",
+    "name": "DataspaceA",
+    "validated": false,
+    "dataspaceId": "686eb87e93fbe5388cb95ad3",
+    "createdBy": "dsa1",
+    "createdAt": "2025-07-09T18:44:14.869000",
+    "updatedAt": "2025-07-09T18:44:14.869000",
+    "did": "did:web:consumer-identityhub%3A7083:DataspaceA",
+    "id": "686eb87e93fbe5388cb95ad5"
+  },
+  "updatedAt": {
+    "$date": "2025-09-10T00:31:55.678Z"
+  },
+  "createdAt": "2025-07-09T18:44:14.851000",
+  "createdBy": "dsa1",
+  "validationMethod": {
+    "validationMethod": "dataspace-authority",
+    "validationData": {
+      "authorityEmail": "john.doh@dsa.com"
+    }
+  },
+  "members": 1
+},
+{
+  "_id": {
+    "$oid": "68763a124fa6ac7b0502b742"
+  },
+  "name": "dsb",
+  "responsible": {
+    "name": "b b",
+    "email": "brian@dsb.com"
+  },
+  "properties": {
+    "industrialSector": {
+      "value": "302010",
+      "text": "Beverages"
+    },
+    "website": "",
+    "description": "The DS Beverage dataspace is a secure, collaborative, and trusted data space designed specifically for stakeholders across the entire alcoholic beverage value chain. From grain to glass, this platform enables seamless, sovereign, and compliant data sharing, empowering members to unlock new insights, optimize operations, and drive innovation. ",
+    "tagList": [
+      "Beverage",
+      "Iot"
+    ]
+  },
+  "accessLevel": 3,
+  "updatedBy": "brian",
+  "organization": {
+    "responsible": {
+      "name": "b b",
+      "email": "brian@dsb.com"
+    },
+    "updatedBy": "brian",
+    "name": "dsbops",
+    "validated": false,
+    "dataspaceId": "68763a124fa6ac7b0502b742",
+    "createdBy": "brian",
+    "createdAt": "2025-07-15T11:22:58.363000",
+    "updatedAt": "2025-07-15T11:22:58.363000",
+    "did": "did:web:consumer-identityhub%3A7083:dsbops",
+    "id": "68763a124fa6ac7b0502b744"
+  },
+  "updatedAt": {
+    "$date": "2025-07-23T19:47:01.899Z"
+  },
+  "createdAt": "2025-07-15T11:22:58.344000",
+  "createdBy": "brian",
+  "members": 2,
+  "validationMethod": {
+    "validationMethod": "dataspace-authority",
+    "validationData": {
+      "authorityEmail": "brian@dsb.com"
+    }
+  }
+}]
